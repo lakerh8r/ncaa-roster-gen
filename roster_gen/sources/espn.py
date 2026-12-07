@@ -163,8 +163,10 @@ def espn_teams():
 def espn_team_roster(espn_team_id):
     """Return list of player dicts from ESPN roster API."""
     def fetch():
+        # Without an explicit limit ESPN silently caps the roster at 100
+        # athletes, dropping ~20-30 players from most FBS rosters.
         d = _fetch_json(
-            f"https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/{espn_team_id}/roster"
+            f"https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/{espn_team_id}/roster?limit=500"
         )
         if not d:
             return None
@@ -187,7 +189,8 @@ def espn_team_roster(espn_team_id):
                     "status": (it.get("status") or {}).get("type", "active"),
                 })
         return out
-    return _cached(f"roster_{espn_team_id}", fetch, ttl=86400 * 3)
+    # v2: cache key bumped so truncated (100-player) rosters are not reused.
+    return _cached(f"roster_v2_{espn_team_id}", fetch, ttl=86400 * 3)
 
 
 def _parse_player_stats_json(d):

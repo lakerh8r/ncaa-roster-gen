@@ -335,7 +335,9 @@ def run(year, base_dir, out_dir=None, log=print, rename=True, realignment=False,
         cand = filtered
 
         def _depth_key(p):
-            st = p.get("_stats_raw") or {}
+            raw = p.get("_stats_raw") or {}
+            # _stats_raw is keyed by season; rank on the latest relevant one.
+            st = raw.get(str(season)) or raw.get(str(prior)) or {}
             touches = (_num(st.get("receptions", 0)) + _num(st.get("rushingAttempts", 0))
                        + _num(st.get("completions", 0)) + _num(st.get("tackles", 0)))
             jersey_priority = 0 if p.get("_had_jersey", False) else 1
