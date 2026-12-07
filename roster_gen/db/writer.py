@@ -42,6 +42,18 @@ def _build_body_index(base_db):
     return idx
 
 
+# PL*/PR* are mostly left/right body and gear fields, but these share the
+# prefix and are not appearance: redshirt and three ratings.
+_NOT_BODY = {"PRSD", "PRBK", "PRBS", "PRTR"}
+
+
+def _is_body_field(name):
+    if name in _NOT_BODY:
+        return False
+    return (name.startswith("BS") or name.startswith("PL") or name.startswith("PR")
+            or name in ("PGHE", "PUHE", "PHCL", "PHIT"))
+
+
 def _find_closest_body(base_db, pos, weight):
     """Find the base player (same position) with closest weight; return their body/face fields."""
     idx = _build_body_index(base_db)
@@ -65,7 +77,7 @@ def _find_closest_body(base_db, pos, weight):
     for f in base_play.fields:
         if f.is_string:
             continue
-        if f.name.startswith("BS") or f.name.startswith("PL") or f.name.startswith("PR") or f.name in ("PGHE", "PUHE", "PHCL", "PHIT"):
+        if _is_body_field(f.name):
             try:
                 result[f.name] = base_play.get_int(best_rec, f.name)
             except Exception:
@@ -74,23 +86,9 @@ def _find_closest_body(base_db, pos, weight):
 
 
 def _set_player_row(t, rec, p, attrs, base_db=None):
-    t.set_str(rec, "PFNA", (p.get("first") or "")[:11])
-    t.set_str(rec, "PLNA", (p.get("last") or "")[:13])
-    t.set_int(rec, "PWGT", (p.get("weight", 200) - 160))
-    t.set_int(rec, "TGID", p["team"])
-    t.set_int(rec, "PPOS", p["pos"])
-    t.set_int(rec, "PYEA", p.get("year", 1))
-    t.set_int(rec, "PRSD", 1 if p.get("redshirt") else 0)
-    t.set_int(rec, "PHGT", p.get("height", 72))
-    t.set_int(rec, "PJEN", p.get("jersey", 0) or 0)
-    if p.get("hometown_code") is not None:
-        t.set_int(rec, "RCHD", p["hometown_code"])
-    for k, v in (attrs or {}).items():
-        try:
-            t.set_int(rec, k, int(v))
-        except Exception:
-            pass
-    # Fix body type and skin tone: copy from closest base player by position+weight
+    # Body type and skin tone first: copy from the closest base player by
+    # position+weight. It runs before the player's own fields so it can never
+    # overwrite them.
     body = _find_closest_body(base_db, p["pos"], p.get("weight", 200))
     if body:
         for f, v in body.items():
@@ -101,13 +99,28 @@ def _set_player_row(t, rec, p, attrs, base_db=None):
     else:
         # fallback: reset body/face fields to 0 (game default)
         for f in t.fields:
-            if (not f.is_string and
-                    (f.name.startswith("BS") or f.name.startswith("PL") or
-                     f.name.startswith("PR") or f.name in ("PGHE", "PUHE", "PHCL"))):
+            if not f.is_string and _is_body_field(f.name):
                 try:
                     t.set_int(rec, f.name, 0)
                 except Exception:
                     pass
+    t.set_str(rec, "PFNA", (p.get("first") or "")[:11])
+    t.set_str(rec, "PLNA", (p.get("last") or "")[:13])
+    t.set_int(rec, "PWGT", (p.get("weight", 200) - 160))
+    t.set_int(rec, "TGID", p["team"])
+    t.set_int(rec, "PPOS", p["pos"])
+    t.set_int(rec, "PYEA", p.get("year", 1))
+    # PRSD: 0 = no redshirt, 2 = redshirted (the only values base saves use).
+    t.set_int(rec, "PRSD", 2 if p.get("redshirt") else 0)
+    t.set_int(rec, "PHGT", p.get("height", 72))
+    t.set_int(rec, "PJEN", p.get("jersey", 0) or 0)
+    if p.get("hometown_code") is not None:
+        t.set_int(rec, "RCHD", p["hometown_code"])
+    for k, v in (attrs or {}).items():
+        try:
+            t.set_int(rec, k, int(v))
+        except Exception:
+            pass
     pgid = t.get_int(rec, "PGID")
     t.set_int(rec, "POID", pgid)
 
