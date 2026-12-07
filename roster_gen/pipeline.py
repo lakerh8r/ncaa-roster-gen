@@ -10,6 +10,8 @@ from roster_gen.db.roster import teams, players
 from roster_gen.db.writer import write_roster
 from roster_gen.sources.espn import espn_team_roster, espn_player_stats, map_position
 from roster_gen.sources.team_map import build_team_map
+from roster_gen.sources.hometowns import resolve_hometown, state_fallbacks
+from collections import Counter
 from roster_gen.ratings.engine import rate_players
 from roster_gen import paths
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -157,6 +159,12 @@ def run(year, base_dir, out_dir=None, log=print, rename=True, realignment=False,
     base_pgids = {t["tgid"]: [p["pgid"] for p in players_by_team.get(t["tgid"], [])]
                   for t in base_teams}
 
+    # Per-state fallback hometown: the state's most common code in the base save.
+    _play = db.table("PLAY")
+    home_fallbacks = state_fallbacks(
+        _play.get_int(_play.record(i), "RCHD") for i in range(_play.current_records))
+    home_counts = Counter()
+
     log("[3/6] Scraping rosters...")
     log(f"  Fetching {len(base_teams)} rosters in parallel ({workers} workers)...")
     roster_cache = {}
@@ -245,6 +253,9 @@ def run(year, base_dir, out_dir=None, log=print, rename=True, realignment=False,
                 "espn_id": rp["espn_id"], "_class": rp.get("class", ""),
                 "_status": rp.get("status", "active"),
                 "slug": rp.get("slug", ""),
+                "home_city": rp.get("home_city", ""),
+                "home_state": rp.get("home_state", ""),
+                "home_country": rp.get("home_country", ""),
                 "_stats_loaded": False,
             })
 
@@ -278,6 +289,9 @@ def run(year, base_dir, out_dir=None, log=print, rename=True, realignment=False,
                 "espn_id": rp["espn_id"], "_class": rp.get("class", ""),
                 "_status": rp.get("status", "active"),
                 "slug": rp.get("slug", ""),
+                "home_city": rp.get("home_city", ""),
+                "home_state": rp.get("home_state", ""),
+                "home_country": rp.get("home_country", ""),
                 "_stats_loaded": False,
             })
 
@@ -363,6 +377,10 @@ def run(year, base_dir, out_dir=None, log=print, rename=True, realignment=False,
                 pri = st.get(seasons_sorted[1], {}) if len(seasons_sorted) > 1 else {}
             p["stats"] = cur
             p["prior_stats"] = pri
+            code, how = resolve_hometown(p.get("home_city"), p.get("home_state"),
+                                         p.get("home_country"), home_fallbacks)
+            p["hometown_code"] = code
+            home_counts[how or "kept"] += 1
 
         # assign jersey numbers
         used_numbers = set()
@@ -416,6 +434,9 @@ def run(year, base_dir, out_dir=None, log=print, rename=True, realignment=False,
 
     if stats_pool is not None:
         stats_pool.shutdown(wait=False)
+
+    log(f"  Hometowns: {home_counts['exact']} exact, {home_counts['close']} close match, "
+        f"{home_counts['state']} state only, {home_counts['kept']} kept from base")
 
     _mark("Step 3: scrape rosters")
 

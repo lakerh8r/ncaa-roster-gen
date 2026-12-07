@@ -174,6 +174,7 @@ def espn_team_roster(espn_team_id):
         for g in d.get("athletes", []):
             for it in g.get("items", []):
                 exp = it.get("experience", {}) or {}
+                birth = it.get("birthPlace") or {}
                 out.append({
                     "espn_id": it.get("id"),
                     "first": it.get("firstName", ""),
@@ -187,10 +188,14 @@ def espn_team_roster(espn_team_id):
                     "experience": exp.get("years", 0),
                     "class": exp.get("abbreviation", ""),
                     "status": (it.get("status") or {}).get("type", "active"),
+                    "home_city": birth.get("city", ""),
+                    "home_state": birth.get("state", ""),
+                    "home_country": birth.get("country", ""),
                 })
         return out
-    # v2: cache key bumped so truncated (100-player) rosters are not reused.
-    return _cached(f"roster_v2_{espn_team_id}", fetch, ttl=86400 * 3)
+    # v3: cache key bumped so rosters cached without hometowns (or truncated
+    # at 100 players, before v2) are not reused.
+    return _cached(f"roster_v3_{espn_team_id}", fetch, ttl=86400 * 3)
 
 
 def _parse_player_stats_json(d):

@@ -1,0 +1,4115 @@
+code,city,state
+1,Theodore,AL
+2,Gunterville,AL
+3,Prichard,AL
+4,Adamsville,AL
+5,Vestavia Hills,AL
+6,Mountain Brook,AL
+7,West End-Cobb,AL
+8,Rainbow City,AL
+9,Dothan,AL
+10,Fort McClellan,AL
+11,Clanton,AL
+12,Unions Springs,AL
+13,Fairfield,AL
+14,Eufaula,AL
+15,Moody,AL
+16,Pleasant Grove,AL
+17,Jasper,AL
+18,Troy,AL
+19,Northport,AL
+20,Bay Minette,AL
+21,Leeds,AL
+22,Andalusia,AL
+23,Alabaster,AL
+24,Midfield,AL
+25,Tillmans Corner,AL
+26,Anniston,AL
+27,Atmore,AL
+28,Homewood,AL
+29,Prattville,AL
+30,Wetumpka,AL
+31,Elba,AL
+32,Selma,AL
+33,Sylacauga,AL
+34,Athens,AL
+35,Albertville,AL
+36,Russellville,AL
+37,Hoke Bluff,AL
+38,Piedmont,AL
+39,Trussville,AL
+40,Jacksonville,AL
+41,Hamilton,AL
+42,Oneota,AL
+43,Enterprise,AL
+44,Irondale,AL
+45,Fort Payne,AL
+46,Helena,AL
+47,Roanoke,AL
+48,Fairhope,AL
+49,Hoover,AL
+50,Gadsden,AL
+51,Boaz,AL
+52,Tallassee,AL
+53,Marion,AL
+54,Brighton,AL
+55,Daphne,AL
+56,Saks,AL
+57,Pinson-Clay,AL
+58,Muscle Shoals,AL
+59,Hartselle,AL
+60,Fultondale,AL
+61,Montevallo,AL
+62,Childersburg,AL
+63,Birmingham,AL
+64,Holt,AL
+65,Huntsville,AL
+66,Sheffield,AL
+67,Tarrant,AL
+68,Opp,AL
+69,Meadowbrook,AL
+70,Daleville,AL
+71,Oxford,AL
+72,Arab,AL
+73,Ozark,AL
+74,Madison,AL
+75,Greenville,AL
+76,Bessemer,AL
+77,Mobile,AL
+78,Monroeville,AL
+79,Tuskegee,AL
+80,Redstone Arsenal,AL
+81,Cahaba Heights,AL
+82,Southside,AL
+83,Opelika,AL
+84,Brewton,AL
+85,Center Point,AL
+86,Hueytown,AL
+87,Demopolis,AL
+88,Chickasaw,AL
+89,Forestdale,AL
+90,Glencoe,AL
+91,Attalla,AL
+92,Auburn,AL
+93,Decatur,AL
+94,Thomasville,AL
+95,Tuscaloosa,AL
+96,Alexander City,AL
+97,Rainsville,AL
+98,Montgomery,AL
+99,Scottsboro,AL
+100,Lanett,AL
+101,Pelham,AL
+102,Phenix City,AL
+103,Talladega,AL
+104,Saraland,AL
+105,Cullman,AL
+106,Florence,AL
+107,Gardendale,AL
+108,Pell City,AL
+109,Millbrook,AL
+110,Jackson,AL
+111,Foley,AL
+112,Geneva,AL
+113,Tuscumbia,AL
+114,Selmont,AL
+115,Haleyville,AL
+116,Valley,AL
+117,Fort Rucker,AL
+118,Satsuma,AL
+119,Evergreen,AL
+256,Nikiski,AK
+257,Bethel,AK
+258,Unalaska,AK
+259,Ketchikan,AK
+260,Knik-Fairview,AK
+261,Wasilla,AK
+262,Lakes,AK
+263,Sterling,AK
+264,Kenai,AK
+265,Barrow,AK
+266,Palmer,AK
+267,Kodiak,AK
+268,Valdez,AK
+269,Anchorage,AK
+270,Sitka,AK
+271,College,AK
+272,Meadow Lakes,AK
+273,Fairbanks,AK
+274,Juneau,AK
+275,Homer,AK
+512,Yuma,AZ
+513,Thatcher,AZ
+514,Glendale,AZ
+515,Cottonwood,AZ
+516,Clifton,AZ
+517,Ajo,AZ
+518,Coolidge,AZ
+519,Globe,AZ
+520,Wickenburg,AZ
+521,Bullhead City,AZ
+522,Scottsdale,AZ
+523,Phoenix,AZ
+524,Benson,AZ
+525,Tucson,AZ
+526,Douglas,AZ
+527,Gaudalupe,AZ
+528,St. Johns,AZ
+529,Chandler,AZ
+530,Florence,AZ
+531,Chino Valley,AZ
+532,Sun Lakes,AZ
+533,Valencia West,AZ
+534,Somerton,AZ
+535,Tolleson,AZ
+536,Avra Valley,AZ
+537,Cave Creek,AZ
+538,N Kingman-Butler,AZ
+539,Lake Havasu,AZ
+540,Kayenta,AZ
+541,Chinle,AZ
+542,Window Rock,AZ
+543,Big Park,AZ
+544,Goodyear,AZ
+545,Central Heights,AZ
+546,Phoenix,AZ
+547,Flagstaff,AZ
+548,Oracle,AZ
+549,Show Low,AZ
+550,Tempe,AZ
+551,Prescott Valley,AZ
+552,Sun City West,AZ
+553,Camp Verde,AZ
+554,Willcox,AZ
+555,Peoria,AZ
+556,Bisbee,AZ
+557,Snowflake,AZ
+558,Nogales,AZ
+559,Avondale,AZ
+560,Sun City,AZ
+561,Parker,AZ
+562,San Luis,AZ
+563,San Manuel,AZ
+564,Surprise,AZ
+565,Apache Junction,AZ
+566,Safford,AZ
+567,Superior,AZ
+568,Whiteriver,AZ
+569,Buckeye,AZ
+570,Oro Valley,AZ
+571,Eloy,AZ
+572,Tuba City,AZ
+573,Sierra Vista,AZ
+574,El Mirage,AZ
+575,Holbook,AZ
+576,Sierra Vista,AZ
+577,Mesa,AZ
+578,Fort Defiance,AZ
+579,Paradise Valley,AZ
+580,Prescott,AZ
+581,Dewey-Humboldt,AZ
+582,Phoenix,AZ
+583,Casa Grande,AZ
+584,Fountian Hills,AZ
+585,Catalina,AZ
+586,Fortuna Foothills,AZ
+587,Litchfield Park,AZ
+588,Page,AZ
+589,Mohave Valley,AZ
+590,Winslow,AZ
+591,Payson,AZ
+592,Sedona,AZ
+593,South Tucson,AZ
+594,Picture Rocks,AZ
+595,Flowing Wells,AZ
+596,Green Valley,AZ
+597,Cottonwood,AZ
+598,San Carlos,AZ
+599,Gilbert,AZ
+600,Sells,AZ
+601,Kingman,AZ
+602,Eagar,AZ
+768,Greenwood,AR
+769,Hot Springs,AR
+770,Harrison,AR
+771,Pine Bluff,AR
+772,Stuttgart,AR
+773,Hot Springs Vlg,AR
+774,Mena,AR
+775,Camden,AR
+776,Fordyce,AR
+777,Warren,AR
+778,Malvern,AR
+779,Helena,AR
+780,Gibson,AR
+781,Hope,AR
+782,Betonville,AR
+783,Cabot,AR
+784,Brinkley,AR
+785,Nashville,AR
+786,Newport,AR
+787,Forrest City,AR
+788,Texarkana,AR
+789,Morrilton,AR
+790,Marianna,AR
+791,Blytheville,AR
+792,Fort Smith,AR
+793,Barling,AR
+794,Maumelle,AR
+795,Osceola,AR
+796,Trumann,AR
+797,Mountain Home,AR
+798,Benton,AR
+799,Siloam Springs,AR
+800,Dumas,AR
+801,Van Buren,AR
+802,Russellville,AR
+803,Jonesboro,AR
+804,Rogers,AR
+805,Springdale,AR
+806,Sherwood,AR
+807,Lonoke,AR
+808,Heber Springs,AR
+809,Magnolia,AR
+810,Jacksonville,AR
+811,Wynne,AR
+812,Monticello,AR
+813,N Little Rock,AR
+814,Walnut Ridge,AR
+815,Beebe,AR
+816,El Dorado,AR
+817,Ashdown,AR
+818,Dermott,AR
+819,Batesville,AR
+820,Little Rock,AR
+821,Crossett,AR
+822,West Helena,AR
+823,Arkadelphia,AR
+824,White Hall,AR
+825,Paragould,AR
+826,Conway,AR
+827,De Queen,AR
+828,Searcy,AR
+829,Cherokee Vlg,AR
+830,Marion,AR
+831,Bella Vista,AR
+832,McGehee,AR
+833,Pocahontas,AR
+834,Bryant,AR
+835,West Memphis,AR
+836,Clarksville,AR
+837,Fayetteville,AR
+1024,Oxnard,CA
+1025,Anaheim,CA
+1026,Santee,CA
+1027,Arden-Arcade,CA
+1028,Temple City,CA
+1029,Laguna Niguel,CA
+1030,Modesto,CA
+1031,Napa,CA
+1032,Ontario,CA
+1033,San Diego,CA
+1034,Placentia,CA
+1035,Garden Grove,CA
+1036,Santa Cruz,CA
+1037,Cathedral City,CA
+1038,Monterey Park,CA
+1039,Santa Clarita,CA
+1040,San Bernardino,CA
+1041,S San Franciso,CA
+1042,Yorba Linda,CA
+1043,Vallejo,CA
+1044,Rancho Cucamonga,CA
+1045,La Mesa,CA
+1046,Richmond,CA
+1047,San Francisco,CA
+1048,Palmdale,CA
+1049,San Leandro,CA
+1050,Monrovia,CA
+1051,Antioch,CA
+1052,Tracy,CA
+1053,Corona,CA
+1054,Riverside,CA
+1055,Pico Rivera,CA
+1056,Pittsburg,CA
+1057,San Jose,CA
+1058,Beverly Hills,CA
+1059,Fullerton,CA
+1060,Westminster,CA
+1061,Parkway,CA
+1062,Novato,CA
+1063,Bellflower,CA
+1064,Redwood City,CA
+1065,Gilroy,CA
+1066,Carson,CA
+1067,San Marcos,CA
+1068,Tustin,CA
+1069,Newark,CA
+1070,Los Angeles,CA
+1071,Orange,CA
+1072,Lakewood,CA
+1073,Hesperia,CA
+1074,Alhambra,CA
+1075,Montebello,CA
+1076,La Verne,CA
+1077,Manhattan Beach,CA
+1078,Culver City,CA
+1079,Chula Vista,CA
+1080,Cypress,CA
+1081,Lompoc,CA
+1082,Hayward,CA
+1083,Bakersfield,CA
+1084,Santa Monica,CA
+1085,Newport Beach,CA
+1086,Ran Palos Verdes,CA
+1087,Whittier,CA
+1088,Stockton,CA
+1089,Visalia,CA
+1090,Huntington Beach,CA
+1091,Carmichael,CA
+1092,Santa Ana,CA
+1093,San Francisco,CA
+1094,Azusa,CA
+1095,Livermore,CA
+1096,South Gate,CA
+1097,La Mirada,CA
+1098,Spring Valley,CA
+1099,Lodi,CA
+1100,Los Angeles,CA
+1101,Moreno Valley,CA
+1102,Rohnert Park,CA
+1103,Santa Rosa,CA
+1104,Costa Mesa,CA
+1105,Salinas,CA
+1106,Haceinda Heights,CA
+1107,Torrance,CA
+1108,Downey,CA
+1109,Standford,CA
+1110,Palo Alto,CA
+1111,San Ramon,CA
+1112,Union City,CA
+1113,Davis,CA
+1114,Fontana,CA
+1115,Escondido,CA
+1116,San Duenaventura,CA
+1117,Baldwin Park,CA
+1118,Hawthorne,CA
+1119,Santa Maria,CA
+1120,Alameda,CA
+1121,Camarillo,CA
+1122,Hemet,CA
+1123,E Los Angeles,CA
+1124,San Jose,CA
+1125,Castro Valley,CA
+1126,San Luis Obispo,CA
+1127,San Clemente,CA
+1128,La Puente,CA
+1129,Vista,CA
+1130,Redondo Beach,CA
+1131,South Whittier,CA
+1132,Sunnyvale,CA
+1133,Pleasant Hill,CA
+1134,Roseville,CA
+1135,Lynwood,CA
+1136,Carlsbad,CA
+1137,Laguna Hills,CA
+1138,Pasadena,CA
+1139,Rancho Cordova,CA
+1140,Oakland,CA
+1141,Pleasanton,CA
+1142,Norwalk,CA
+1143,Daly City,CA
+1144,San Jose,CA
+1145,Glendora,CA
+1146,Covina,CA
+1147,San Gabriel,CA
+1148,Berkeley,CA
+1149,Stanton,CA
+1150,Danville,CA
+1151,Fairfield,CA
+1152,El Cajon,CA
+1153,Rowland Heights,CA
+1154,Fremont,CA
+1155,Claremont,CA
+1156,Encinitas,CA
+1157,Petaluma,CA
+1158,Diamond Bar,CA
+1159,West Hollywood,CA
+1160,Cupertino,CA
+1161,Fresno,CA
+1162,Brea,CA
+1163,National City,CA
+1164,El Monte,CA
+1165,Altadena,CA
+1166,Florence-Graham,CA
+1167,Sacramento,CA
+1168,West Covina,CA
+1169,Arcadia,CA
+1170,Citrus Heights,CA
+1171,Lancaster,CA
+1172,Apple Valley,CA
+1173,Chico,CA
+1174,Watsonville,CA
+1175,Lakeside,CA
+1176,Hollywood,CA
+1177,Woodland,CA
+1178,Indio,CA
+1179,Dana Point,CA
+1180,Hanford,CA
+1181,Walnut Creek,CA
+1182,Oceanside,CA
+1183,North Highlands,CA
+1184,Turlock,CA
+1185,Los Angeles,CA
+1186,San Dimas,CA
+1187,Chino,CA
+1188,Vacaville,CA
+1189,Paramount,CA
+1190,Burbank,CA
+1191,El Centro,CA
+1192,Concord,CA
+1193,Redlands,CA
+1194,Mountain View,CA
+1195,Seaside,CA
+1196,El Toro,CA
+1197,Tulare,CA
+1198,San Diego,CA
+1199,Huntington Park,CA
+1200,Bell,CA
+1201,San Bruno,CA
+1202,Campbell,CA
+1203,Thousand Oaks,CA
+1204,Highland,CA
+1205,Manteca,CA
+1206,Glendale,CA
+1207,Gardena,CA
+1208,Willowbrook,CA
+1209,Compton,CA
+1210,San Mateo,CA
+1211,Irvine,CA
+1212,Buena Park,CA
+1213,Cerritos,CA
+1214,Santa Clara,CA
+1215,San Rafael,CA
+1216,Merced,CA
+1217,Colton,CA
+1218,Pacifica,CA
+1219,La Habra,CA
+1220,Upland,CA
+1221,Santa Barbara,CA
+1222,Monterey,CA
+1223,Casa de Oro,CA
+1224,Bell Gardens,CA
+1225,Milpitas,CA
+1226,Inglewood,CA
+1227,Poway,CA
+1228,Victorville,CA
+1229,Long Beach,CA
+1230,San Diego,CA
+1231,Redding,CA
+1232,Yucaipa,CA
+1233,Westmont,CA
+1234,Mission Viejo,CA
+1235,Martinez,CA
+1236,Rialto,CA
+1237,Fountain Valley,CA
+1238,Rosemead,CA
+1239,Pomona,CA
+1240,Palm Springs,CA
+1241,Clovis,CA
+1242,Simi Valley,CA
+1280,Fruitvale,CO
+1281,Castle Rock,CO
+1282,Aurora,CO
+1283,Gunbarrel,CO
+1284,Fort Morgan,CO
+1285,Gateway,CO
+1286,Fountain,CO
+1287,Loveland,CO
+1288,Gunnison,CO
+1289,Evergreen,CO
+1290,Fort Collins,CO
+1291,Wheat Ridge,CO
+1292,Lafayette,CO
+1293,Clifton,CO
+1294,Westminister East,CO
+1295,Woodland Park,CO
+1296,Cherry Hills Vlg,CO
+1297,Derby,CO
+1298,Evans,CO
+1299,Edgewater,CO
+1300,Durango,CO
+1301,Cimarron Hills,CO
+1302,Manitou Springs,CO
+1303,Colorado Springs,CO
+1304,Canon City,CO
+1305,Louisville,CO
+1306,La Junta,CO
+1307,Orchard Mesa,CO
+1308,Sherrelwood,CO
+1309,Thornton,CO
+1310,Grand Junction,CO
+1311,Air Force Acad,CO
+1312,Black Forest,CO
+1313,Monte Vista,CO
+1314,Appelwood,CO
+1315,Redlands,CO
+1316,Denver,CO
+1317,Littleton,CO
+1318,Windsor,CO
+1319,The Pinery,CO
+1320,Englewood,CO
+1321,Parker,CO
+1322,Lakewood,CO
+1323,Ken Caryl,CO
+1324,Fort Carson,CO
+1325,Arvada,CO
+1326,Sterling,CO
+1327,Southglenn,CO
+1328,Golden,CO
+1329,Security-Widefield,CO
+1330,Castlewood,CO
+1331,Aspen,CO
+1332,Craig,CO
+1333,Longmont,CO
+1334,Lamar,CO
+1335,Pueblo West,CO
+1336,Rifle,CO
+1337,Westminister,CO
+1338,Brighton,CO
+1339,Montrose,CO
+1340,Alamosa,CO
+1341,Glenwood Springs,CO
+1342,Columbine,CO
+1343,Greeley,CO
+1344,Commerce Citry,CO
+1345,Northglenn,CO
+1346,Boulder,CO
+1347,Greenwood Vlg,CO
+1348,Salida,CO
+1349,Highlands Ranch,CO
+1350,Steamboat Spgs,CO
+1351,Pueblo,CO
+1352,Cortez,CO
+1353,Federal Heights,CO
+1354,Sheridan,CO
+1355,Trinidad,CO
+1356,Fort Lupton,CO
+1357,Welby,CO
+1358,Stratmoor,CO
+1359,Broomfield,CO
+1536,Nautilus Park,CT
+1537,Stamford,CT
+1538,Storrs,CT
+1539,Newington,CT
+1540,Meriden,CT
+1541,West Hartford,CT
+1542,Shelton,CT
+1543,Hartford,CT
+1544,Groton,CT
+1545,Stratford,CT
+1546,Bristol,CT
+1547,West Haven,CT
+1548,Middletown,CT
+1549,Bethel,CT
+1550,Naugatuck,CT
+1551,Southwood Acres,CT
+1552,Waterbury,CT
+1553,Wethersfield,CT
+1554,Norwalk,CT
+1555,Orange,CT
+1556,Windsor Locks,CT
+1557,Danbury,CT
+1558,Willimantic,CT
+1559,East Haven,CT
+1560,New Haven,CT
+1561,Trumbull,CT
+1562,Westport,CT
+1563,Derby,CT
+1564,Ansonia,CT
+1565,North Haven,CT
+1566,New London,CT
+1567,Darien,CT
+1568,New Britain,CT
+1569,East Hartford,CT
+1570,Milford,CT
+1571,Norwich,CT
+1572,Bridgeport,CT
+1573,C Manchester,CT
+1574,Wallingford Ctr,CT
+1575,Torrington,CT
+1792,Elsmere,DE
+1793,Edgemoor,DE
+1794,New Castle,DE
+1795,Dover Base Hsg,DE
+1796,Kent Acres,DE
+1797,Stanton,DE
+1798,Seaford,DE
+1799,Highland Acres,DE
+1800,Newark,DE
+1801,Dover,DE
+1802,Camden,DE
+1803,Milford,DE
+1804,Georgetown,DE
+1805,Woodside East,DE
+1806,Wilmington,DE
+1807,Brookside,DE
+1808,Laurel,DE
+1809,Lewes,DE
+1810,Rodney Village,DE
+1811,Wilmington Manor,DE
+1812,Milton,DE
+1813,Millsboro,DE
+1814,Harrington,DE
+1815,Delaware City,DE
+1816,Smyrna,DE
+1817,Middletown,DE
+1818,Pike Creek,DE
+1819,Rising Sun-Lebanon,DE
+1820,Claymont,DE
+1821,Talleyville,DE
+2048,Leesburg,FL
+2049,Jacksonville,FL
+2050,Kings Point,FL
+2051,Miramar,FL
+2052,Orlando,FL
+2053,Edgewater,FL
+2054,Hallandale,FL
+2055,Bayonet Point,FL
+2056,Altamonte Springs,FL
+2057,Sanford,FL
+2058,Longwood,FL
+2059,Ormond Beach,FL
+2060,Apopka,FL
+2061,Lauderhill,FL
+2062,New Port Richey,FL
+2063,Lake Magdalene,FL
+2064,Wellington,FL
+2065,North Miami Beach,FL
+2066,Hollywood,FL
+2067,Palm Bch Gardens,FL
+2068,Lakeland,FL
+2069,Niceville,FL
+2070,Dunedin,FL
+2071,Carol City,FL
+2072,Bartow,FL
+2073,Myrtle Grove,FL
+2074,Cape Coral,FL
+2075,Boca Del Mar,FL
+2076,Bayshore Gardens,FL
+2077,Tamarac,FL
+2078,Westchester,FL
+2079,Olympia Heights,FL
+2080,Sarasota Springs,FL
+2081,Opa-locka,FL
+2082,Eustis,FL
+2083,Warrington,FL
+2084,West Pensacola,FL
+2085,Boca Grande,FL
+2086,University West,FL
+2087,Port St. Lucie,FL
+2088,Winter Haven,FL
+2089,Brandon,FL
+2090,Pinellas Park,FL
+2091,Ovidedo,FL
+2092,Sarasota,FL
+2093,Winter Garden,FL
+2094,Rockledge,FL
+2095,Ocala,FL
+2096,Goldenrod,FL
+2097,East Naples,FL
+2098,Clearwater,FL
+2099,East Bradenton,FL
+2100,Fort Pierce,FL
+2101,Palm Coast,FL
+2102,Deerfield Beach,FL
+2103,Sunrise,FL
+2104,Palm Bay,FL
+2105,Ensley,FL
+2106,Haines City,FL
+2107,Titusville,FL
+2108,Tarponm Springs,FL
+2109,Lake Wales,FL
+2110,North Lauderdale,FL
+2111,Gainesville,FL
+2112,Spring Hill,FL
+2113,Miami,FL
+2114,Sebring,FL
+2115,Zephyrhills,FL
+2116,Lake Worth,FL
+2117,Winter Springs,FL
+2118,Auburndale,FL
+2119,Aventura,FL
+2120,Ft. Lauderdale,FL
+2121,Melbourne,FL
+2122,Davie,FL
+2123,Greater Northdale,FL
+2124,Casselberry,FL
+2125,Jupiter,FL
+2126,Bellair,FL
+2127,Venice,FL
+2128,Glenvar Heights,FL
+2129,Jasmine Estates,FL
+2130,Lakeside,FL
+2131,Okeechobee,FL
+2132,Cooper City,FL
+2133,Brent,FL
+2134,Dade City,FL
+2135,Vero Beach,FL
+2136,Lehigh Acres,FL
+2137,Palmetto Estates,FL
+2138,Pine Hilles,FL
+2139,Belle Glade,FL
+2140,North Miami,FL
+2141,Daytona Beach,FL
+2142,Pembroke Pines,FL
+2143,Pinewood,FL
+2144,Bonita Springs,FL
+2145,Largo,FL
+2146,Jacksonville Beach,FL
+2147,Marathon,FL
+2148,Kendale Lakes,FL
+2149,Golden Glades,FL
+2150,Carrollwood,FL
+2151,Sweetwater,FL
+2152,South Miami Hts,FL
+2153,Winter Park,FL
+2154,West Little River,FL
+2155,North Fort Myers,FL
+2156,Coral Springs,FL
+2157,Wekiva Springs,FL
+2158,Stuart,FL
+2159,Sunset,FL
+2160,Fort Myers,FL
+2161,Pensacola,FL
+2162,Bloomingdale,FL
+2163,Vero Beach South,FL
+2164,Hialeah,FL
+2165,Tamiami,FL
+2166,Merritt Island,FL
+2167,Key Largo,FL
+2168,Deltona,FL
+2169,Port Orange,FL
+2170,Kendall,FL
+2171,Tampa,FL
+2172,Englewood,FL
+2173,Coconut Creek,FL
+2174,Brownsville,FL
+2175,Miami Beach,FL
+2176,Boca Raton,FL
+2177,Punta Gorda,FL
+2178,Holiday,FL
+2179,Coral Gables,FL
+2180,Miami Lakes,FL
+2181,Immokalee,FL
+2182,Fairview Shores,FL
+2183,Cocoa,FL
+2184,Fort Meade,FL
+2185,Cutler Ridge,FL
+2186,Quincy,FL
+2187,Maitland,FL
+2188,Homestead,FL
+2189,Fort Walton Beach,FL
+2190,Safety Harbor,FL
+2191,Oakland Park,FL
+2192,Kathleen,FL
+2193,Bellview,FL
+2194,Ocoee,FL
+2195,Palm Harbor,FL
+2196,Margate,FL
+2197,DeLand,FL
+2198,Coral Terrance,FL
+2199,Miami Springs,FL
+2200,Oak Ridge,FL
+2201,Boynton Beach,FL
+2202,Temple Terrace,FL
+2203,St. Cloud,FL
+2204,New Smyrna Beach,FL
+2205,Naples,FL
+2206,Mulberry,FL
+2207,Key West,FL
+2208,West Palm Beach,FL
+2209,Port Charlotte,FL
+2210,Delray Beach,FL
+2211,Greenacres City,FL
+2212,Panama City,FL
+2213,Plant City,FL
+2214,Conway,FL
+2215,Riviera Beach,FL
+2216,Kissimmee,FL
+2217,Frostproof,FL
+2218,Chattahoochee,FL
+2219,Cutler,FL
+2220,Leisure City,FL
+2221,North Naples,FL
+2222,Gladeview,FL
+2223,St. Petersburg,FL
+2224,Pompano Beach,FL
+2225,Plantation,FL
+2226,Highpoint,FL
+2227,Lauderdale Lakes,FL
+2228,Tallahassee,FL
+2229,Bradenton,FL
+2304,South Augusta,GA
+2305,Hinesville,GA
+2306,Buford,GA
+2307,West Augusta,GA
+2308,Carrollton,GA
+2309,Douglas,GA
+2310,Moultrie,GA
+2311,Wrightsville,GA
+2312,Powder Springs,GA
+2313,Lithia Springs,GA
+2314,Marietta,GA
+2315,North Druid Hills,GA
+2316,Druid Hills,GA
+2317,Athens,GA
+2318,Lawrenceville,GA
+2319,Albany,GA
+2320,Forest Park,GA
+2321,LaGrange,GA
+2322,Douglasville,GA
+2323,Chamblee,GA
+2324,Duluth,GA
+2325,Martinez,GA
+2326,Belvedere Park,GA
+2327,Savannah,GA
+2328,Dalton,GA
+2329,Alpharetta,GA
+2330,Redan,GA
+2331,St. Simons,GA
+2332,Snellvilles,GA
+2333,Lilburn,GA
+2334,Jesup,GA
+2335,Cedartown,GA
+2336,Riverdale,GA
+2337,North Decatur,GA
+2338,Vinings,GA
+2339,Garden City,GA
+2340,Brunswick,GA
+2341,Fort Stewart,GA
+2342,Macon,GA
+2343,Fort Benning South,GA
+2344,Warner Robins,GA
+2345,Mountain Park,GA
+2346,Kennesaw,GA
+2347,Tifton,GA
+2348,Waycross,GA
+2349,Union City,GA
+2350,Atlanta,GA
+2351,Dunwoody,GA
+2352,College Park,GA
+2353,Cordele,GA
+2354,Toccoa,GA
+2355,Fort Valley,GA
+2356,Vidalia,GA
+2357,Thomson,GA
+2358,Thomaston,GA
+2359,Smyrna,GA
+2360,Peachtree City,GA
+2361,Covington,GA
+2362,Villa Rice,GA
+2363,Rome,GA
+2364,Fair Oaks,GA
+2365,Candler-McAfee,GA
+2366,Griffin,GA
+2367,Tucker,GA
+2368,Roswell,GA
+2369,Swainsboro,GA
+2370,North Atlanta,GA
+2371,Augusta,GA
+2372,Sandy Springs,GA
+2373,Panthersville,GA
+2374,Perry,GA
+2375,Thomasville,GA
+2376,Conyers,GA
+2377,Gainesville,GA
+2378,Americus,GA
+2379,Statesboro,GA
+2380,Decatur,GA
+2381,Fitzgerald,GA
+2382,Doraville,GA
+2383,Dock Junction,GA
+2384,Columbus,GA
+2385,Cairo,GA
+2386,Gresham Park,GA
+2387,Winder,GA
+2388,Country Club Est,GA
+2389,Cartersville,GA
+2390,Milledgeville,GA
+2391,Calhoun,GA
+2392,Newnan,GA
+2393,Fort Gordon,GA
+2394,Bainbridge,GA
+2395,Mableton,GA
+2396,Monroe,GA
+2397,Dublin,GA
+2398,Wilmington Island,GA
+2399,Valdosta,GA
+2400,Evans,GA
+2401,St. Marys,GA
+2402,East Point,GA
+2403,Gaines School,GA
+2404,Scottdale,GA
+2560,Ewa Beach,HI
+2561,Kealakekua,HI
+2562,Manoa,HI
+2563,Lahinaluna,HI
+2564,Kahului,HI
+2565,Waimea,HI
+2566,Wahiawa,HI
+2567,Kailua,HI
+2568,Lahaina,HI
+2569,Kalihi,HI
+2570,Halawa,HI
+2571,Hilo,HI
+2572,Kahuku,HI
+2573,Wailuku,HI
+2574,Kaneohe,HI
+2575,Waianae,HI
+2576,Mililani Town,HI
+2577,Waipahu,HI
+2578,Pearl City,HI
+2579,Kapalama,HI
+2580,Nanakuli,HI
+2581,Honolulu,HI
+2582,Kihei,HI
+2583,Kapaa,HI
+2584,Aiea,HI
+2585,St. Louis Heights,HI
+2586,Kaimuki,HI
+2587,Kapolei,HI
+2588,Waihee-Waiehu,HI
+2589,Waipio,HI
+2590,Napili-Honokowai,HI
+2591,Waimalu,HI
+2816,Boise,ID
+2817,Sandpoint,ID
+2818,Rigby,ID
+2819,Buhl,ID
+2820,Merdian,ID
+2821,Orofino,ID
+2822,Emmett,ID
+2823,Jerome,ID
+2824,Nampa,ID
+2825,Salmon,ID
+2826,Heyburn,ID
+2827,Moscow,ID
+2828,Shelley,ID
+2829,Gooding,ID
+2830,Pocatello,ID
+2831,Hailey,ID
+2832,St. Anthony,ID
+2833,Hayden,ID
+2834,Chubbuck,ID
+2835,Soda Springs,ID
+2836,Twin Falls,ID
+2837,Mountain Home,ID
+2838,Burley,ID
+2839,Post Falls,ID
+2840,Rupert,ID
+2841,Lewiston,ID
+2842,Garden City,ID
+2843,American Falls,ID
+2844,Eagle,ID
+2845,Coeur d'Alene,ID
+2846,Caldwell,ID
+2847,Ammon,ID
+2848,Preston,ID
+2849,Idaho Falls,ID
+2850,Blackfoot,ID
+2851,Rexburg,ID
+2852,Payette,ID
+2853,Weiser,ID
+2854,Grangeville,ID
+3072,East Moline,IL
+3073,Homewood,IL
+3074,East St. Louis,IL
+3075,East Peoria,IL
+3076,DeKalb,IL
+3077,Mundelein,IL
+3078,Palatine,IL
+3079,Naperville,IL
+3080,Cahokia,IL
+3081,Northbrook,IL
+3082,Brookfield,IL
+3083,Westmont,IL
+3084,Glen Ellyn,IL
+3085,Alsip,IL
+3086,Normal,IL
+3087,South Holland,IL
+3088,Collinsville,IL
+3089,Bolingbrook,IL
+3090,Urbana,IL
+3091,De Kalb,IL
+3092,Highland Park,IL
+3093,Elgin,IL
+3094,Melrose Park,IL
+3095,Addison,IL
+3096,Burbank,IL
+3097,Dolton,IL
+3098,Harvey,IL
+3099,Lisle,IL
+3100,Joliet,IL
+3101,Macomb,IL
+3102,Zion,IL
+3103,Chicago,IL
+3104,Woodridge,IL
+3105,Decatur,IL
+3106,Lake Forest,IL
+3107,Wilmette,IL
+3108,Carpentersville,IL
+3109,Hoffman Estates,IL
+3110,Skokie,IL
+3111,Rolling Meadows,IL
+3112,Streamwood,IL
+3113,Quincy,IL
+3114,Kankakee,IL
+3115,Danville,IL
+3116,North Chicago,IL
+3117,Carol Stream,IL
+3118,Berwyn,IL
+3119,Evanston,IL
+3120,Roselle,IL
+3121,Arlington Heights,IL
+3122,Alton,IL
+3123,Rockford,IL
+3124,Mount Prospect,IL
+3125,Freeport,IL
+3126,Cicero,IL
+3127,Charleston,IL
+3128,Elmwood Park,IL
+3129,Jacksonville,IL
+3130,St. Charles,IL
+3131,Waukegan,IL
+3132,Chicago Heights,IL
+3133,Chicago,IL
+3134,Libertyville,IL
+3135,Bensenville,IL
+3136,Carbondale,IL
+3137,Mattoon,IL
+3138,Schaumburg,IL
+3139,Galesburg,IL
+3140,Park Ridge,IL
+3141,Springfield,IL
+3142,Crystal Lake,IL
+3143,Darien,IL
+3144,Buffalo Grove,IL
+3145,Lansing,IL
+3146,Oak Lawn,IL
+3147,Tinley Park,IL
+3148,Granite City,IL
+3149,Niles,IL
+3150,Rock Island,IL
+3151,Machesney Park,IL
+3152,Blue Island,IL
+3153,Hanover Park,IL
+3154,Des Plaines,IL
+3155,Wheaton,IL
+3156,Peoria,IL
+3157,Wheeling,IL
+3158,Aurora,IL
+3159,Glendale Heights,IL
+3160,Palos Hills,IL
+3161,Moline,IL
+3162,Champaign,IL
+3163,Park Forest,IL
+3164,Elk Grove Village,IL
+3165,Orland Park,IL
+3166,Oak Forest,IL
+3167,Oak Park,IL
+3168,Bellwood,IL
+3169,Calumet City,IL
+3170,Bartlett,IL
+3171,Maywood,IL
+3172,Bloomington,IL
+3173,Chicago,IL
+3174,Belleville,IL
+3175,Glenview,IL
+3176,Lombard,IL
+3177,Morton Grove,IL
+3178,Villa Park,IL
+3179,Elmhurst,IL
+3180,Pekin,IL
+3181,Downer Grove,IL
+3182,Evergreen Park,IL
+3183,Ottawa,IL
+3184,Franklin Park,IL
+3328,La Porte,IN
+3329,Michigan City,IN
+3330,Martinsville,IN
+3331,Goshen,IN
+3332,New Haven,IN
+3333,Shelbyville,IN
+3334,Cedar Lake,IN
+3335,Valparaiso,IN
+3336,Carmel,IN
+3337,Brownsburg,IN
+3338,Lebanon,IN
+3339,Bluffton,IN
+3340,Wabash,IN
+3341,Portage,IN
+3342,Plainfield,IN
+3343,Merrillville,IN
+3344,Bloomington,IN
+3345,Kendallville,IN
+3346,Bedford,IN
+3347,Marion,IN
+3348,Indianapolis,IN
+3349,Kokomo,IN
+3350,Mishawaka,IN
+3351,Seymour,IN
+3352,Hammond,IN
+3353,Vincennes,IN
+3354,Crown Point,IN
+3355,Greensburg,IN
+3356,Warsaw,IN
+3357,Noblesville,IN
+3358,Greencastle,IN
+3359,Elwood,IN
+3360,East Chicago,IN
+3361,Peru,IN
+3362,Auburn,IN
+3363,South Bend,IN
+3364,Greenwood,IN
+3365,Crawfordsville,IN
+3366,Jasper,IN
+3367,Beech Grove,IN
+3368,Granger,IN
+3369,Indianapolis,IN
+3370,West Lafayette,IN
+3371,Frankfort,IN
+3372,Schererville,IN
+3373,Washington,IN
+3374,Lawrence,IN
+3375,Huntington,IN
+3376,Plymouth,IN
+3377,Speedway,IN
+3378,Indianapolis,IN
+3379,Chesterton,IN
+3380,Princeton,IN
+3381,Dyer,IN
+3382,Highland,IN
+3383,Lake Station,IN
+3384,Greenfield,IN
+3385,Madison,IN
+3386,Hobart,IN
+3387,New Castle,IN
+3388,New Albany,IN
+3389,Gary,IN
+3390,Muncie,IN
+3391,Logansport,IN
+3392,Fort Wayne,IN
+3393,Griffith,IN
+3394,Tell City,IN
+3395,Brazil,IN
+3396,Fishers,IN
+3397,Anderson,IN
+3398,Columbus,IN
+3399,Clarksville,IN
+3400,Elkhart,IN
+3401,Evansville,IN
+3402,Richmond,IN
+3403,Munster,IN
+3404,Connersville,IN
+3405,Jeffersonville,IN
+3406,Terre Haute,IN
+3407,Decatur,IN
+3408,Franklin,IN
+3409,Lafayette,IN
+3584,Keokuk,IA
+3585,Boone,IA
+3586,Waterloo,IA
+3587,Clarinda,IA
+3588,Sioux Center,IA
+3589,Red Oak,IA
+3590,Decorah,IA
+3591,Harlan,IA
+3592,Urbandale,IA
+3593,Carroll,IA
+3594,Coralville,IA
+3595,Fairfield,IA
+3596,Nevada,IA
+3597,Ames,IA
+3598,Waverly,IA
+3599,Independence,IA
+3600,Altoona,IA
+3601,Spencer,IA
+3602,Algona,IA
+3603,Des Moines,IA
+3604,Newton,IA
+3605,Marion,IA
+3606,Indianola,IA
+3607,Windsor Heights,IA
+3608,Denison,IA
+3609,Mount Pleasant,IA
+3610,Manchester,IA
+3611,Iowa Falls,IA
+3612,Oelwein,IA
+3613,Pella,IA
+3614,Cedar Rapids,IA
+3615,Maquoketa,IA
+3616,Washington,IA
+3617,Clear Lake,IA
+3618,Atlantic,IA
+3619,Hiawatha,IA
+3620,Le Mars,IA
+3621,Webster City,IA
+3622,Clive,IA
+3623,Sheldon,IA
+3624,Centerville,IA
+3625,Clinton,IA
+3626,Norwalk,IA
+3627,West Des Moines,IA
+3628,Mason City,IA
+3629,Sioux City,IA
+3630,Oskaloosa,IA
+3631,Fort Dodge,IA
+3632,Estherville,IA
+3633,Muscatine,IA
+3634,Cherokee,IA
+3635,Ankeny,IA
+3636,Iowa City,IA
+3637,Ottumwa,IA
+3638,Cedar Falls,IA
+3639,Vinton,IA
+3640,Perry,IA
+3641,Anamose,IA
+3642,Shenandoah,IA
+3643,Knoxville,IA
+3644,Charles City,IA
+3645,Storm Lake,IA
+3646,Davenport,IA
+3647,Marshalltown,IA
+3648,Creston,IA
+3649,Fort Madison,IA
+3650,Bettendorf,IA
+3651,Burlington,IA
+3652,Council Bluffs,IA
+3653,Dubuque,IA
+3840,Winfield,KS
+3841,Ulysses,KS
+3842,Leavenworth,KS
+3843,Independence,KS
+3844,Lyons,KS
+3845,Beloit,KS
+3846,Hays,KS
+3847,Parsons,KS
+3848,Iola,KS
+3849,Atchison,KS
+3850,Osawatomie,KS
+3851,Lenexa,KS
+3852,Coffeyville,KS
+3853,Valley Center,KS
+3854,Clay Center,KS
+3855,Bel Aire,KS
+3856,Bonner Springs,KS
+3857,Hutchinson,KS
+3858,Arkansas City,KS
+3859,Overland Park,KS
+3860,Derby,KS
+3861,Concordia,KS
+3862,Leawood,KS
+3863,Wellington,KS
+3864,Wamego,KS
+3865,Olathe,KS
+3866,Junction City,KS
+3867,El Dorado,KS
+3868,Hiawatha,KS
+3869,McPherson,KS
+3870,Fairway,KS
+3871,Ottawa,KS
+3872,Shawnee,KS
+3873,Liberal,KS
+3874,Wichita,KS
+3875,Pratt,KS
+3876,Mission,KS
+3877,Edwardsville,KS
+3878,Colby,KS
+3879,Manhattan,KS
+3880,Scott City,KS
+3881,Mulvane,KS
+3882,Chanute,KS
+3883,Goodland,KS
+3884,Haysville,KS
+3885,Abilene,KS
+3886,Kansas City,KS
+3887,Park City,KS
+3888,Garden City,KS
+3889,Newton,KS
+3890,Fort Scott,KS
+3891,Prairie Village,KS
+3892,Mission Hill,KS
+3893,Andover,KS
+3894,Larned,KS
+3895,Roeland Park,KS
+3896,Emporia,KS
+3897,Great Bend,KS
+3898,Russell,KS
+3899,Lawrence,KS
+3900,Salina,KS
+3901,Fort Riley North,KS
+3902,Dodge City,KS
+3903,Merriam,KS
+3904,Paola,KS
+3905,Baxter Springs,KS
+3906,Pittsburg,KS
+3907,Topeka,KS
+3908,Lansing,KS
+3909,Augusta,KS
+4096,Fairdale,KY
+4097,Newburg,KY
+4098,Nicholasville,KY
+4099,Harrodsburg,KY
+4100,Lebanon,KY
+4101,Glasgow,KY
+4102,Russellville,KY
+4103,Douglass Hills,KY
+4104,Burlington,KY
+4105,Edgewood,KY
+4106,Jeffersontown,KY
+4107,Hopkinsville,KY
+4108,Middlesborough,KY
+4109,Alexandria,KY
+4110,Shelbyville,KY
+4111,Valley Station,KY
+4112,Pleasure Ridge Pk,KY
+4113,Elsmere,KY
+4114,Highview,KY
+4115,Dayton,KY
+4116,Georgetown,KY
+4117,Berea,KY
+4118,Villa Hills,KY
+4119,Richmond,KY
+4120,Lyndon,KY
+4121,Bardstown,KY
+4122,Somerset,KY
+4123,Cynthiana,KY
+4124,Fern Creek,KY
+4125,Hillview,KY
+4126,Shively,KY
+4127,Louisville,KY
+4128,Independence,KY
+4129,Campbellsville,KY
+4130,Paducah,KY
+4131,Frankfort,KY
+4132,Bellevue,KY
+4133,Hazard,KY
+4134,Fort Mitchell,KY
+4135,Fort Wright,KY
+4136,Pikeville,KY
+4137,Flatwoods,KY
+4138,Mayfield,KY
+4139,Versailles,KY
+4140,Henderson,KY
+4141,Ashland,KY
+4142,Elizabethtown,KY
+4143,Murray,KY
+4144,Florence,KY
+4145,Redcliff,KY
+4146,St. Dennis,KY
+4147,Westwood,KY
+4148,Fort Thomas,KY
+4149,Madisonville,KY
+4150,Monticello,KY
+4151,Williamsburg,KY
+4152,Okolona,KY
+4153,Beuchel,KY
+4154,Maysville,KY
+4155,Mount Sterling,KY
+4156,Franklin,KY
+4157,Erlanger,KY
+4158,Lawrenceburg,KY
+4159,Owensboro,KY
+4160,Danville,KY
+4161,Ft Campbell North,KY
+4162,Talyor Mill,KY
+4163,London,KY
+4164,Covington,KY
+4165,Winchester,KY
+4166,Paris,KY
+4167,St. Matthews,KY
+4168,Fort Knox,KY
+4169,Princeton,KY
+4170,Newport,KY
+4171,Bowling Green,KY
+4172,Mt Washington,KY
+4173,Morehead,KY
+4174,Corbin,KY
+4175,Lexington-Fayette,KY
+4352,Violet,LA
+4353,Plaquemine,LA
+4354,Timberlane,LA
+4355,Marrero,LA
+4356,Bossier City,LA
+4357,Galliano,LA
+4358,Brownsville,LA
+4359,Bogalusa,LA
+4360,Meraux,LA
+4361,Jonesboro,LA
+4362,Patterson,LA
+4363,Marksville,LA
+4364,Oid Jefferson,LA
+4365,Belle Chasse,LA
+4366,Harvey,LA
+4367,Westwego,LA
+4368,Gray,LA
+4369,Jeanerette,LA
+4370,Winnsboro,LA
+4371,Bunkie,LA
+4372,Port Allen,LA
+4373,Oak Hills Place,LA
+4374,Merrydale,LA
+4375,Ferriday,LA
+4376,Zachary,LA
+4377,Rayville,LA
+4378,Mandeville,LA
+4379,Donaldsonville,LA
+4380,Arabi,LA
+4381,Abbeville,LA
+4382,River Ridge,LA
+4383,Vivian,LA
+4384,Shenandoah,LA
+4385,Gretna,LA
+4386,Breaux Bridge,LA
+4387,Metairie,LA
+4388,Slidell,LA
+4389,Lacombre,LA
+4390,Cut Off,LA
+4391,Pineville,LA
+4392,Jennings,LA
+4393,Church Point,LA
+4394,Gonzales,LA
+4395,Alexandria,LA
+4396,Scott,LA
+4397,Village St. George,LA
+4398,Bastrop,LA
+4399,Hammond,LA
+4400,Grambling,LA
+4401,Homer,LA
+4402,Ville Platter,LA
+4403,Avondale,LA
+4404,Terrytown,LA
+4405,Red Chute,LA
+4406,Claiborne,LA
+4407,New Orleans,LA
+4408,Winnfield,LA
+4409,Jefferson,LA
+4410,Opelousas,LA
+4411,Chalmette,LA
+4412,Prien,LA
+4413,Monroe,LA
+4414,Harahan,LA
+4415,Ponchatoula,LA
+4416,Minden,LA
+4417,Ruston,LA
+4418,Springhill,LA
+4419,Waggaman,LA
+4420,Bayou Vista,LA
+4421,Crowley,LA
+4422,Reserve,LA
+4423,Berwick,LA
+4424,Eunice,LA
+4425,St. Martinville,LA
+4426,Fort Polk South,LA
+4427,Lake Charles,LA
+4428,Franklin,LA
+4429,Estelle,LA
+4430,LaPlace,LA
+4431,Denham Springs,LA
+4432,Larose,LA
+4433,Baton Rouge,LA
+4434,Baker,LA
+4435,Raceland,LA
+4436,Covington,LA
+4437,Natchitoches,LA
+4438,DeRidder,LA
+4439,Lake Providence,LA
+4440,Carencro,LA
+4441,Gardere,LA
+4442,New Roads,LA
+4443,Amite City,LA
+4444,Mimosa Park,LA
+4445,Oakdale,LA
+4446,Bayou Cane,LA
+4447,Schriever,LA
+4448,Rayne,LA
+4449,Mansfield,LA
+4450,Houma,LA
+4451,Moss Bluff,LA
+4452,Morgan City,LA
+4453,Poydras,LA
+4454,Kaplan,LA
+4455,New Iberia,LA
+4456,Kenner,LA
+4457,Monticello,LA
+4458,Lafayette,LA
+4459,Brownsfield,LA
+4460,Bridge City,LA
+4461,Leesville,LA
+4462,West Monroe,LA
+4463,Destrehan,LA
+4464,Vidalia,LA
+4465,Shreveport,LA
+4466,Sulphur,LA
+4467,St. Rose,LA
+4468,Westlake,LA
+4469,Tallulah,LA
+4470,Franklinton,LA
+4471,Thibodaux,LA
+4608,Belfast,ME
+4609,Waterville,ME
+4610,Skowhegan,ME
+4611,Brunswick,ME
+4612,Old Orchard Beach,ME
+4613,Ellsworth,ME
+4614,Bangor,ME
+4615,South Portland,ME
+4616,Rumford,ME
+4617,Millinocket,ME
+4618,Bath,ME
+4619,Auburn,ME
+4620,Gardiner,ME
+4621,Augusta,ME
+4622,Winslow,ME
+4623,Saco,ME
+4624,Brewer,ME
+4625,Old Town,ME
+4626,Topsham,ME
+4627,Biddeford,ME
+4628,Rockland,ME
+4629,Sanford,ME
+4630,Orono,ME
+4631,Presque Isle,ME
+4632,Portland,ME
+4633,Westbrook,ME
+4634,Lewiston,ME
+4635,Caribou,ME
+4636,Houlton,ME
+4864,Carney,MD
+4865,Catonsville,MD
+4866,Fairland,MD
+4867,White Oak,MD
+4868,Hillcrest Heights,MD
+4869,Arbutus,MD
+4870,Hagerstown,MD
+4871,Parkville,MD
+4872,Perry Hall,MD
+4873,Ferndale,MD
+4874,Towson,MD
+4875,North Bethesda,MD
+4876,Arnold,MD
+4877,Columbia,MD
+4878,Rockville,MD
+4879,Colesville,MD
+4880,Ellicott City,MD
+4881,Olney,MD
+4882,Dundalk,MD
+4883,Lanham-Seabrook,MD
+4884,Chillum,MD
+4885,Hyattsville,MD
+4886,Glen Burnie,MD
+4887,Edgewood,MD
+4888,Rosedale,MD
+4889,Reisterstown,MD
+4890,Baltimore,MD
+4891,Randallstown,MD
+4892,Baltimore,MD
+4893,Gaithersburg,MD
+4894,Cumberland,MD
+4895,Frederick,MD
+4896,Lake Shore,MD
+4897,Bel Air South,MD
+4898,Potomac,MD
+4899,Greenbelt,MD
+4900,Langley Park,MD
+4901,Salisbury,MD
+4902,St. Charles,MD
+4903,Severn,MD
+4904,Laurel,MD
+4905,Luthervl-Timonium,MD
+4906,Camp Springs,MD
+4907,Essex,MD
+4908,Fort Washington,MD
+4909,Bel Air North,MD
+4910,Elkridge,MD
+4911,Takoma Park,MD
+4912,Green Haven,MD
+4913,Aspen Hill,MD
+4914,East Riverdale,MD
+4915,Adelphi,MD
+4916,Severna Park,MD
+4917,Woodlawn,MD
+4918,Germantown,MD
+4919,South Gate,MD
+4920,College Park,MD
+4921,Cockeysville,MD
+4922,Forestville,MD
+4923,North Laurel,MD
+4924,Annapolis,MD
+4925,Bethesda,MD
+4926,Aberdeen,MD
+4927,Milford Mill,MD
+4928,Lochearn,MD
+4929,Wheaton-Glenmount,MD
+4930,Baltimore,MD
+4931,South Laurel,MD
+4932,Suitland-Silver Hill,MD
+4933,Middle River,MD
+4934,Bowie,MD
+4935,Montgomery Vlg,MD
+4936,Baltimore Highlands,MD
+4937,Clinton,MD
+4938,Silver Spring,MD
+4939,North Potomac,MD
+4940,Ox. Hill-Glassmanor,MD
+4941,Redland,MD
+4942,Waldorf,MD
+4943,Beltsville,MD
+4944,Pikesville,MD
+4945,Westminster,MD
+5120,Taunton,MA
+5121,Arlington,MA
+5122,Everett,MA
+5123,Medford,MA
+5124,Attleboro,MA
+5125,Brookline,MA
+5126,Fitchburg,MA
+5127,Quincy,MA
+5128,Braintree,MA
+5129,Lynn,MA
+5130,Hill West Springfield,MA
+5131,Framingham,MA
+5132,Lawrence,MA
+5133,River Waltham,MA
+5134,Marlborough,MA
+5135,Westfield,MA
+5136,Watertown,MA
+5137,Salem,MA
+5138,Beverly,MA
+5139,Chestnut Hill,MA
+5140,Holyoke,MA
+5141,Springfield,MA
+5142,Somerville,MA
+5143,Lexington,MA
+5144,Pittsfield,MA
+5145,Peabody,MA
+5146,Wellesley,MA
+5147,Chelsea,MA
+5148,Randolph,MA
+5149,Northampton,MA
+5150,Chelmsford,MA
+5151,Bedford Norwood,MA
+5152,Gloucester,MA
+5153,Lowell,MA
+5154,Haverhill,MA
+5155,Milton,MA
+5156,Newton,MA
+5157,Needham,MA
+5158,Worcester,MA
+5159,Melrose,MA
+5160,Chicopee,MA
+5161,Revere,MA
+5162,Weymouth,MA
+5163,Fall River,MA
+5164,Malden,MA
+5165,Cambridge,MA
+5166,Leominster,MA
+5167,Springfield Natick,MA
+5168,Brockton,MA
+5169,Woburn,MA
+5170,New Bedford,MA
+5171,Boston,MA
+5376,Roseville,MI
+5377,Alpena,MI
+5378,Wixom,MI
+5379,Jackson,MI
+5380,Howell,MI
+5381,Garden City,MI
+5382,Bay City,MI
+5383,Owosso,MI
+5384,Saginaw,MI
+5385,Trenton,MI
+5386,Niles,MI
+5387,St. Joseph,MI
+5388,Hamtramck,MI
+5389,Battle Creek,MI
+5390,Berkley,MI
+5391,Flint,MI
+5392,Westland,MI
+5393,Northview,MI
+5394,Southfield,MI
+5395,Kalamazoo,MI
+5396,Madison Heights,MI
+5397,Port Huron,MI
+5398,Farmington Hills,MI
+5399,Woodhaven,MI
+5400,Rochester Hills,MI
+5401,Wayne,MI
+5402,Escanaba,MI
+5403,Ann Arbor,MI
+5404,Clinton,MI
+5405,Highland Park,MI
+5406,Holt,MI
+5407,Walker,MI
+5408,Muskegon Hts,MI
+5409,Marysville,MI
+5410,Forest Hills,MI
+5411,Farmington,MI
+5412,Grosse Ile,MI
+5413,Fraser,MI
+5414,Lincoln Park,MI
+5415,Auburn Hills,MI
+5416,Fenton,MI
+5417,Tecumseh,MI
+5418,Grosse Pt. Woods,MI
+5419,Haslett,MI
+5420,Sterling Heights,MI
+5421,Plymouth,MI
+5422,Ferndale,MI
+5423,Grand Rapids,MI
+5424,Grandville,MI
+5425,Detriot,MI
+5426,Sturgis,MI
+5427,Canton,MI
+5428,Okemos,MI
+5429,Flat Rock,MI
+5430,Melvindale,MI
+5431,Cadillac,MI
+5432,Lansing,MI
+5433,Westwood,MI
+5434,Charlotte,MI
+5435,Taylor,MI
+5436,Lambertville,MI
+5437,Romulus,MI
+5438,Dearborn,MI
+5439,E. Grand Rapids,MI
+5440,Adrian,MI
+5441,Muskegon,MI
+5442,Gladstone,MI
+5443,Harrison,MI
+5444,Plymouth,MI
+5445,Grand Haven,MI
+5446,Center Line,MI
+5447,Dearborn Heights,MI
+5448,Hazel Park,MI
+5449,Manistee,MI
+5450,Mason,MI
+5451,River Rouge,MI
+5452,Hillsdale,MI
+5453,Grosse Pt. Park,MI
+5454,Harper Woods,MI
+5455,St. Johns,MI
+5456,Shelby,MI
+5457,Bloomfield,MI
+5458,Bridgeport,MI
+5459,Marshall,MI
+5460,Birmingham,MI
+5461,Allendale,MI
+5462,Grace Blanc,MI
+5463,St. Clair Shores,MI
+5464,Houghton,MI
+5465,Fair Plain,MI
+5466,Ecorse,MI
+5467,Marquette,MI
+5468,Three Rivers,MI
+5469,Midland,MI
+5470,Wyandotte,MI
+5471,Monroe,MI
+5472,Warren,MI
+5473,Waterford,MI
+5474,Jenison,MI
+5475,Pontiac,MI
+5476,Livonia,MI
+5477,Benton Harbor,MI
+5478,Ypsilanti,MI
+5479,East Lansing,MI
+5480,Grand Ledge,MI
+5481,Detriot,MI
+5482,Lapeer,MI
+5483,Riverview,MI
+5484,Waverly,MI
+5485,Inkster,MI
+5486,Redford,MI
+5487,Sault Ste. Marie,MI
+5488,Royal Oak,MI
+5489,Flushing,MI
+5490,Buena Vista,MI
+5491,Clawson,MI
+5492,Alma,MI
+5493,Mount Clemens,MI
+5494,Beverly Hills,MI
+5495,Detriot,MI
+5496,Southgate,MI
+5497,Coldwater,MI
+5498,Troy,MI
+5499,Ishpeming,MI
+5500,Portage,MI
+5501,Lowell,MI
+5502,Shields,MI
+5503,Menominee,MI
+5504,Greenville,MI
+5505,Oak Park,MI
+5506,Kentwood,MI
+5507,Holland,MI
+5508,Traverse City,MI
+5509,Norton Shores,MI
+5510,Saginaw South,MI
+5511,Albion,MI
+5512,Novi,MI
+5513,Mount Pleasant,MI
+5514,Burton,MI
+5515,Big Rapids,MI
+5516,Cutlerville,MI
+5517,Saginaw North,MI
+5518,Beecher,MI
+5519,Iron Mountain,MI
+5520,Grosse Pt. Farms,MI
+5521,Wyoming,MI
+5522,Allen Park,MI
+5523,Saline,MI
+5524,West Bloomfield,MI
+5525,Ironwood,MI
+5526,East Detriot,MI
+5527,Rochester,MI
+5632,Brooklyn Center,MN
+5633,Maple Grove,MN
+5634,Maplewood,MN
+5635,Duluth,MN
+5636,White Bear Lake,MN
+5637,Edina,MN
+5638,Lakeville,MN
+5639,Richfield,MN
+5640,Minneapolis,MN
+5641,Bloomington,MN
+5642,New Hope,MN
+5643,South St. Paul,MN
+5644,Blaine,MN
+5645,Eagan,MN
+5646,Coon Rapids,MN
+5647,Willmar,MN
+5648,New Brighton,MN
+5649,Burnsville,MN
+5650,West St. Paul,MN
+5651,Woodbury,MN
+5652,Golden Valley,MN
+5653,Mankato,MN
+5654,Roseville,MN
+5655,Owatonna,MN
+5656,Apple Valley,MN
+5657,Minnetonka,MN
+5658,Oakdale,MN
+5659,Moorehead,MN
+5660,Faribault,MN
+5661,Fridley,MN
+5662,Columbia Heights,MN
+5663,Shoreview,MN
+5664,Crystal,MN
+5665,Hibbing,MN
+5666,Inver Grove Hts,MN
+5667,Hopkins,MN
+5668,Albert Lea,MN
+5669,St. Louis Park,MN
+5670,St. Paul,MN
+5671,Cottage Grove,MN
+5672,Rochester,MN
+5673,Eden Prairie,MN
+5674,Anoka,MN
+5675,Winona,MN
+5676,Austin,MN
+5677,Brooklyn Park,MN
+5678,Champlin,MN
+5679,Plymouth,MN
+5680,Hastings,MN
+5681,St. Cloud,MN
+5888,Magee,MS
+5889,Olive Brach,MS
+5890,Fulton,MS
+5891,Greenville,MS
+5892,Tupelo,MS
+5893,Flowood,MS
+5894,Pass Christian,MS
+5895,Columbus,MS
+5896,Iuka,MS
+5897,Clarksdale,MS
+5898,Grenada,MS
+5899,Ellisville,MS
+5900,Jackson,MS
+5901,Ripley,MS
+5902,New Albany,MS
+5903,Louisville,MS
+5904,Forest,MS
+5905,Oxford,MS
+5906,Long Beach,MS
+5907,Senatobia,MS
+5908,Carthage,MS
+5909,Laurel,MS
+5910,West Point,MS
+5911,Morton,MS
+5912,Pascagoula,MS
+5913,Hernando,MS
+5914,West Hattiesburg,MS
+5915,Newton,MS
+5916,Waveland,MS
+5917,Starkville,MS
+5918,Batesville,MS
+5919,Waynesboro,MS
+5920,Columbia,MS
+5921,Baldwyn,MS
+5922,Clinton,MS
+5923,Gautier,MS
+5924,Ruleville,MS
+5925,Okolona,MS
+5926,Holly Springs,MS
+5927,Aberdeen,MS
+5928,Meridian,MS
+5929,Petal,MS
+5930,Indianola,MS
+5931,Brandon,MS
+5932,Leland,MS
+5933,Ridgeland,MS
+5934,St. Martin,MS
+5935,Amory,MS
+5936,Orange Grove,MS
+5937,Madison,MS
+5938,Vicksburg,MS
+5939,Brookhaven,MS
+5940,Pearl,MS
+5941,Vancleave,MS
+5942,Crystal Springs,MS
+5943,Water Valley,MS
+5944,Verona,MS
+5945,Cleveland,MS
+5946,Ocean Springs,MS
+5947,Nort Gulfport,MS
+5948,Corinth,MS
+5949,Hattiesburg,MS
+5950,Gulf Hills,MS
+5951,Escatawpa,MS
+5952,Ponotoc,MS
+5953,Kosciusko,MS
+5954,Canton,MS
+5955,McComb,MS
+5956,Natchez,MS
+5957,Winona,MS
+5958,Hazlehurst,MS
+5959,Philadelphia,MS
+5960,Biloxi,MS
+5961,Durant,MS
+5962,D'Iberville,MS
+5963,Yazoo City,MS
+5964,Booneville,MS
+5965,Houston,MS
+5966,Gulfport,MS
+5967,Picayune,MS
+5968,Bay St. Louis,MS
+5969,Moss Point,MS
+5970,Southaven,MS
+5971,Richaldn,MS
+5972,Hollandale,MS
+5973,Wiggins,MS
+5974,Latimer,MS
+5975,Greenwood,MS
+5976,Horn Lake,MS
+6144,Poplar Bluff,MO
+6145,St. Charles,MO
+6146,Concord,MO
+6147,Jefferson City,MO
+6148,Jennings,MO
+6149,University City,MO
+6150,Kansas City,MO
+6151,O'Fallon,MO
+6152,Joplin,MO
+6153,Mexico,MO
+6154,Sappington,MO
+6155,Clayton,MO
+6156,Chesterfield,MO
+6157,Crestwood,MO
+6158,Independence,MO
+6159,Washington,MO
+6160,Affton,MO
+6161,Overland,MO
+6162,Warrensburg,MO
+6163,Marshall,MO
+6164,Kennett,MO
+6165,Lee's Summit,MO
+6166,Ft. Leonard Wood,MO
+6167,St. Peters,MO
+6168,Grandview,MO
+6169,Berkeley,MO
+6170,Hazelwood,MO
+6171,Belton,MO
+6172,Springfield,MO
+6173,St. Joseph,MO
+6174,Ballwin,MO
+6175,Gladstone,MO
+6176,Kirkwood,MO
+6177,Spanish Lake,MO
+6178,Maryland Heights,MO
+6179,Bridgeton,MO
+6180,Columbia,MO
+6181,Farmington,MO
+6182,Hannibal,MO
+6183,Liberty,MO
+6184,Webster Groves,MO
+6185,Rolla,MO
+6186,St. Louis,MO
+6187,Oakville,MO
+6188,Ferguson,MO
+6189,Lemay,MO
+6190,Raytown,MO
+6191,Sedalia,MO
+6192,Creve Coeur,MO
+6193,Cape Girardeau,MO
+6194,Mehlville,MO
+6195,Florissant,MO
+6196,St. Ann,MO
+6197,Bellefontaine,MO
+6198,Carthage,MO
+6199,Arnold,MO
+6200,Kirksville,MO
+6201,Blue Springs,MO
+6202,Moberly,MO
+6203,Sikeston,MO
+6400,Whitefish,MT
+6401,Colstrip,MT
+6402,Helena Valley,MT
+6403,Billings,MT
+6404,Havre,MT
+6405,Lewistown,MT
+6406,Evergreen,MT
+6407,Polson,MT
+6408,Dillon,MT
+6409,Lockwood,MT
+6410,Livingston,MT
+6411,Deer Lodge,MT
+6412,Butte-Silver Bow,MT
+6413,Glendive,MT
+6414,Anaconda-Deer Ldg,MT
+6415,Helena Valley,MT
+6416,Kalispell,MT
+6417,Missoula,MT
+6418,Great Falls,MT
+6419,Cut Bank,MT
+6420,Miles City,MT
+6421,Orchard Homes,MT
+6422,Bozeman,MT
+6423,Glasgow,MT
+6424,Columbia Falls,MT
+6425,Laurel,MT
+6426,Belgrade,MT
+6427,Helena,MT
+6428,Sidney,MT
+6656,North Platte,NE
+6657,Chadron,NE
+6658,Bellevue,NE
+6659,McCook,NE
+6660,Grand Island,NE
+6661,South Sioux City,NE
+6662,Fairbury,NE
+6663,Aurora,NE
+6664,Cozad,NE
+6665,Columbus,NE
+6666,Ogallala,NE
+6667,Alliance,NE
+6668,La Vista,NE
+6669,Lincoln,NE
+6670,Wayne,NE
+6671,Seward,NE
+6672,Wahoo,NE
+6673,Norfolk,NE
+6674,Beatrice,NE
+6675,Pierce,NE
+6676,Gering,NE
+6677,Broken Bow,NE
+6678,Holdrege,NE
+6679,Lexington,NE
+6680,Scottsbluff,NE
+6681,Papillion,NE
+6682,Ralston,NE
+6683,Schuyler,NE
+6684,Blair,NE
+6685,Sidney,NE
+6686,Omaha,NE
+6687,Nebraska City,NE
+6688,Hastings,NE
+6689,Osmond,NE
+6690,York,NE
+6691,Crete,NE
+6692,Kearney,NE
+6693,O'Neill,NE
+6694,Falls City,NE
+6695,Fremont,NE
+6912,Battle Mountain,NV
+6913,Winchester,NV
+6914,Crystal Bay,NV
+6915,Sparks,NV
+6916,Boulder City,NV
+6917,Johnson Lane,NV
+6918,East Las Vegas,NV
+6919,Pahrump,NV
+6920,Fallon,NV
+6921,Moapa Valley,NV
+6922,Fernley,NV
+6923,Carson City,NV
+6924,New Washoe City,NV
+6925,North Las Vegas,NV
+6926,Enterprise,NV
+6927,Spring Valley,NV
+6928,Paradise,NV
+6929,Hawthorne,NV
+6930,Sunrise Manor,NV
+6931,Indian Hills,NV
+6932,Carlin,NV
+6933,Yerington,NV
+6934,Sun Valley,NV
+6935,Dayton,NV
+6936,Gardnerville Ranch,NV
+6937,Henderson,NV
+6938,Reno,NV
+6939,Tonopah,NV
+6940,Winnemucca,NV
+6941,Las Vegas,NV
+6942,Kingsbury,NV
+6943,Lovelock,NV
+6944,Silver Springs,NV
+6945,Elko,NV
+6946,Ely,NV
+6947,West Wendover,NV
+6948,Spring Creek,NV
+6949,Gradnerville,NV
+6950,Laughlin,NV
+7168,Littleton,NH
+7169,Keene,NH
+7170,Somersworth,NH
+7171,Farmington,NH
+7172,Franklin,NH
+7173,Laconia,NH
+7174,Hanover,NH
+7175,Rochester,NH
+7176,Plymouth,NH
+7177,Newmarket,NH
+7178,Milford,NH
+7179,East Merricmack,NH
+7180,Lebanon,NH
+7181,Concord,NH
+7182,Derry,NH
+7183,Dover,NH
+7184,Pinardville,NH
+7185,Berlin,NH
+7186,Claremont,NH
+7187,Exeter,NH
+7188,Nashua,NH
+7189,Hudson,NH
+7190,Suncook,NH
+7191,Londonderry,NH
+7192,Manchester,NH
+7193,Portsmouth,NH
+7194,South Hooksett,NH
+7195,Hampton,NH
+7196,Durham,NH
+7197,Newport,NH
+7424,South Plainfield,NJ
+7425,Union,NJ
+7426,Kearny,NJ
+7427,Colonia,NJ
+7428,Paramus,NJ
+7429,North Plainfield,NJ
+7430,Carteret,NJ
+7431,Elizabeth,NJ
+7432,Plainfield,NJ
+7433,Cranford,NJ
+7434,Bergenfield,NJ
+7435,Lakewood,NJ
+7436,Lodi,NJ
+7437,Hackensack,NJ
+7438,Piscataway,NJ
+7439,Brick Township,NJ
+7440,New Brunswick,NJ
+7441,Pennsauken,NJ
+7442,New Milford,NJ
+7443,Summit,NJ
+7444,Perth Amboy,NJ
+7445,Westfield,NJ
+7446,North Bergen,NJ
+7447,Fort Lee,NJ
+7448,Iselin,NJ
+7449,Englewood,NJ
+7450,Jersey City,NJ
+7451,Trenton,NJ
+7452,Ewing,NJ
+7453,Woodbridge,NJ
+7454,Hawthorne,NJ
+7455,Edison,NJ
+7456,Cherry Hill,NJ
+7457,Bayonne,NJ
+7458,Willingboro,NJ
+7459,Garfield,NJ
+7460,Rutherford,NJ
+7461,Teaneck,NJ
+7462,Bloomfield,NJ
+7463,Madison,NJ
+7464,Fair Lawn,NJ
+7465,Maplewood,NJ
+7466,Passaic,NJ
+7467,Union City,NJ
+7468,Belleville,NJ
+7469,Lyndhurst,NJ
+7470,West New York,NJ
+7471,Livingston,NJ
+7472,Rahway,NJ
+7473,Morristown,NJ
+7474,Irvington,NJ
+7475,Old Bridge,NJ
+7476,Clifton,NJ
+7477,Millville,NJ
+7478,Nutley,NJ
+7479,Cliffside Park,NJ
+7480,Orange,NJ
+7481,Somerset,NJ
+7482,Sayreville,NJ
+7483,East Brunswick,NJ
+7484,Elmwood Park,NJ
+7485,Scotch Plains,NJ
+7486,Millburn,NJ
+7487,Lindenwold,NJ
+7488,Phillipsburg,NJ
+7489,Bridgetown,NJ
+7490,Linden,NJ
+7491,Hillside,NJ
+7492,North Brunswick,NJ
+7493,Vineland,NJ
+7494,Montclair,NJ
+7495,Newark,NJ
+7496,Ridgewood,NJ
+7497,Roselle,NJ
+7498,Hoboken,NJ
+7499,South Orange,NJ
+7500,Atlantic City,NJ
+7501,West Orange,NJ
+7502,Dumont,NJ
+7503,Point Pleasant,NJ
+7504,Pleasantville,NJ
+7505,Paterson,NJ
+7506,Asbury Park,NJ
+7507,Maple Shade,NJ
+7508,Mercerville,NJ
+7509,Parsippany-Troy,NJ
+7510,East Orange,NJ
+7511,West Milford,NJ
+7512,Long Branch,NJ
+7513,Camden,NJ
+7514,Wayne,NJ
+7680,Hobbs,NM
+7681,White Rock,NM
+7682,Rio Rancho,NM
+7683,Chimayo,NM
+7684,Portales,NM
+7685,Truth,NM
+7686,Tularosa,NM
+7687,Santa Cruz,NM
+7688,Shiprock,NM
+7689,Bosque Farms,NM
+7690,Clayton,NM
+7691,Las Vegas,NM
+7692,Lordsburg,NM
+7693,North Valley,NM
+7694,Sunland Park,NM
+7695,Navajo,NM
+7696,Agua Fria,NM
+7697,Chaparral,NM
+7698,Lovington,NM
+7699,Los Ranchos,NM
+7700,Paradise Hills,NM
+7701,Eunice,NM
+7702,Farmington,NM
+7703,Valencia,NM
+7704,Deming,NM
+7705,Socorro,NM
+7706,Taos,NM
+7707,Raton,NM
+7708,Sandia,NM
+7709,Los Chaves,NM
+7710,Edgewood,NM
+7711,Gallup,NM
+7712,Peralta,NM
+7713,Tucumcari,NM
+7714,South Valley,NM
+7715,Bayard,NM
+7716,Santa Rosa,NM
+7717,Anthony,NM
+7718,S Domingo Pueblo,NM
+7719,Espanola,NM
+7720,Sandia Heights,NM
+7721,Crownpoint,NM
+7722,Kirtland,NM
+7723,Bernalillo,NM
+7724,Carlsbad,NM
+7725,Belen,NM
+7726,Clovis,NM
+7727,Alburquerque,NM
+7728,Santa Fe,NM
+7729,Artesia,NM
+7730,Aztec,NM
+7731,Bloomfield,NM
+7732,Eldorado-Santa Fe,NM
+7733,Los Lunas,NM
+7734,Alamogordo,NM
+7735,Rio Communities,NM
+7736,University Park,NM
+7737,Los Alamos,NM
+7738,White Sands,NM
+7739,Ruidoso,NM
+7740,Jal,NM
+7741,Corrales,NM
+7742,Grants,NM
+7743,Zuni Pueblo,NM
+7744,Silver City,NM
+7745,Dulce,NM
+7746,Las Cruces,NM
+7747,Roswell,NM
+7936,Floral Park,NY
+7937,New York,NY
+7938,West Point,NY
+7939,Lindenhurst,NY
+7940,Newburgh,NY
+7941,East Meadow,NY
+7942,Ossining,NY
+7943,Merrick,NY
+7944,East Massapequa,NY
+7945,Lockport,NY
+7946,Plainview,NY
+7947,Tonawanda,NY
+7948,Islip,NY
+7949,Amsterdam,NY
+7950,East Patchoque,NY
+7951,Bellmore,NY
+7952,Kenmore,NY
+7953,Sayville,NY
+7954,Depew,NY
+7955,Brentwood,NY
+7956,Hempstead,NY
+7957,Freeport,NY
+7958,Utica,NY
+7959,Eastchester,NY
+7960,Olean,NY
+7961,Huntington,NY
+7962,Lake Ronkonkoma,NY
+7963,Bethpage,NY
+7964,Medford,NY
+7965,Port Washington,NY
+7966,Hauppauge,NY
+7967,Syracuse,NY
+7968,North Babylon,NY
+7969,Glens Falls,NY
+7970,Mamaroneck,NY
+7971,Gloversville,NY
+7972,Auburn,NY
+7973,Holbrook,NY
+7974,West Babylon,NY
+7975,New York,NY
+7976,Massapequa,NY
+7977,Lackawanna,NY
+7978,Seaford,NY
+7979,Irondequoit,NY
+7980,South Farmingdale,NY
+7981,Port Chester,NY
+7982,Roosevelt,NY
+7983,Elmont,NY
+7984,Scarsdale,NY
+7985,Peekskill,NY
+7986,Bay Shore,NY
+7987,Ronkonkoma,NY
+7988,Binghamton,NY
+7989,Rockville Centre,NY
+7990,West Hempstead,NY
+7991,East Northport,NY
+7992,Glen Cove,NY
+7993,Ithaca,NY
+7994,Kings Park,NY
+7995,Shirley,NY
+7996,Oceanside,NY
+7997,Albany,NY
+7998,Middletown,NY
+7999,Poughkeepsie,NY
+8000,New York,NY
+8001,Pearl River,NY
+8002,Rome,NY
+8003,Commack,NY
+8004,Rochester,NY
+8005,Schenectady,NY
+8006,West Islip,NY
+8007,Buffalo,NY
+8008,Syosset,NY
+8009,Batavia,NY
+8010,Spring Valley,NY
+8011,Yonkers,NY
+8012,Garden City,NY
+8013,Jamestown,NY
+8014,Smithtown,NY
+8015,White Plains,NY
+8016,New Rochelle,NY
+8017,Hicksville,NY
+8018,Watertown,NY
+8019,Huntington Station,NY
+8020,Johnson City,NY
+8021,Plattsburgh,NY
+8022,Uniondale,NY
+8023,Baldwin,NY
+8024,Copiague,NY
+8025,Harrison,NY
+8026,Mount Vernon,NY
+8027,Lynbrook,NY
+8028,Kingston,NY
+8029,North Tonawanda,NY
+8030,Elmira,NY
+8031,Franklin Square,NY
+8032,Greece,NY
+8033,Long Beach,NY
+8034,Brighton,NY
+8035,Cheektowaga,NY
+8036,Troy,NY
+8037,Mineola,NY
+8038,Dix Hills,NY
+8039,Rotterdam,NY
+8040,Cohoes,NY
+8041,Woodmere,NY
+8042,West Seneca,NY
+8043,Levittown,NY
+8044,Cortland,NY
+8045,Coram,NY
+8046,Central Islip,NY
+8047,Oswego,NY
+8048,Niagara Falls,NY
+8049,Massapequa Park,NY
+8050,Centereach,NY
+8051,North Bellmore,NY
+8052,North Massapequa,NY
+8053,Selden,NY
+8054,Wantagh,NY
+8055,Valley Stream,NY
+8056,Deer Park,NY
+8057,Tonawanda,NY
+8058,New City,NY
+8059,Saratoga Springs,NY
+8192,Gastonia,NC
+8193,Concord,NC
+8194,Reidsville,NC
+8195,Kernersville,NC
+8196,Whiteville,NC
+8197,Hillsborough,NC
+8198,Shelby,NC
+8199,Selma,NC
+8200,Erwin,NC
+8201,Elon College,NC
+8202,Williamston,NC
+8203,Half Moon,NC
+8204,Kill Devil Hills,NC
+8205,Mount Olive,NC
+8206,Wilmington,NC
+8207,Forest City,NC
+8208,Weddington,NC
+8209,Sawmills,NC
+8210,Black Mountain,NC
+8211,River Road,NC
+8212,Smith Creek,NC
+8213,Roanoke Rapids,NC
+8214,Conover,NC
+8215,Clemmons,NC
+8216,New Bern,NC
+8217,Goldsboro,NC
+8218,Spindale,NC
+8219,Brevard,NC
+8220,Mooresville,NC
+8221,Lexington,NC
+8222,Henderson,NC
+8223,Greenville,NC
+8224,Kannapolis,NC
+8225,Monroe,NC
+8226,Seagate,NC
+8227,Canton,NC
+8228,Hope Mills,NC
+8229,Hendersonville,NC
+8230,Havelock,NC
+8231,Fort Bragg,NC
+8232,Lenoir,NC
+8233,Beaufort,NC
+8234,Marion,NC
+8235,Wrightsboro,NC
+8236,St. Stephens,NC
+8237,Kings Mountain,NC
+8238,Carrboro,NC
+8239,High Point,NC
+8240,Greensboro,NC
+8241,South Gastonia,NC
+8242,New Hope,NC
+8243,New Hope,NC
+8244,Mint Hill,NC
+8245,Fuquay-Varina,NC
+8246,Silver Lake,NC
+8247,Clayton,NC
+8248,Royal Pines,NC
+8249,Archdale,NC
+8250,Burlington,NC
+8251,Masonboro,NC
+8252,Thomasville,NC
+8253,North Hickory,NC
+8254,Cherryville,NC
+8255,Spring Lake,NC
+8256,Siler City,NC
+8257,Newton,NC
+8258,Statesville,NC
+8259,Waynesville,NC
+8260,Lincolnton,NC
+8261,Garner,NC
+8262,Parkwood,NC
+8263,Clinton,NC
+8264,Matthews,NC
+8265,Sanford,NC
+8266,Jacksonville,NC
+8267,Asheboro,NC
+8268,Raleigh,NC
+8269,Graham,NC
+8270,Stanleyville,NC
+8271,Rockingham,NC
+8272,Belmont,NC
+8273,Mount Holly,NC
+8274,Salisbury,NC
+8275,Mebane,NC
+8276,Hickory,NC
+8277,Davidson,NC
+8278,New River Station,NC
+8279,Southern Pines,NC
+8280,Cullowhee,NC
+8281,Charlotte,NC
+8282,Dunn,NC
+8283,Elkin,NC
+8284,Myrtle Grove,NC
+8285,Camp Lejeune Cen,NC
+8286,Plymouth,NC
+8287,Durham,NC
+8288,Washington,NC
+8289,Windemere,NC
+8290,Mount Airy,NC
+8291,Hamlet,NC
+8292,Kinston,NC
+8293,Chapel Hill,NC
+8294,Morgantown,NC
+8295,Long Beach,NC
+8296,Apex,NC
+8297,Roxboro,NC
+8298,Fayetteville,NC
+8299,Wilson,NC
+8300,Asheville,NC
+8301,Ahoskie,NC
+8302,Trinity,NC
+8303,Edenton,NC
+8304,Laurinburg,NC
+8305,Tarboro,NC
+8306,Red Springs,NC
+8307,Lumberton,NC
+8308,Bessemer City,NC
+8309,Wake Forest,NC
+8310,Rock Mount,NC
+8311,Albermarle,NC
+8312,Boone,NC
+8313,Smithfield,NC
+8314,King,NC
+8315,Butner,NC
+8316,East Rockingham,NC
+8317,Eden,NC
+8318,Farmville,NC
+8319,Cary,NC
+8320,Ayden,NC
+8321,Morehead City,NC
+8322,Piney Green,NC
+8323,Poplar Tent,NC
+8324,Elizabeth City,NC
+8325,James City,NC
+8326,Valdese,NC
+8327,Pinehurst,NC
+8328,Elroy,NC
+8329,Oxford,NC
+8330,Bonnie Donne,NC
+8331,Winston-Salem,NC
+8448,Ellendale,ND
+8449,Langdon,ND
+8450,Williston,ND
+8451,Grand Forks,ND
+8452,Bismarck,ND
+8453,Rugby,ND
+8454,Mandan,ND
+8455,Devils Lake,ND
+8456,Bottineau,ND
+8457,Jamestown,ND
+8458,Oakes,ND
+8459,Grafton,ND
+8460,Lisbon,ND
+8461,Park River,ND
+8462,Dickinson,ND
+8463,Harvey,ND
+8464,Minot,ND
+8465,Hazen,ND
+8466,Mayville,ND
+8467,Belcourt,ND
+8468,Watford City,ND
+8469,West Fargo,ND
+8470,Beulah,ND
+8471,Fargo,ND
+8472,Wahpeton,ND
+8473,Bowman,ND
+8474,Valley City,ND
+8475,Carrington,ND
+8704,Cleveland,OH
+8705,Vandalia,OH
+8706,Wickliffe,OH
+8707,Landen,OH
+8708,Fostoria,OH
+8709,Oxford,OH
+8710,Coshocton,OH
+8711,Madeira,OH
+8712,Mentor,OH
+8713,Forest Park,OH
+8714,Fort McKinley,OH
+8715,North Madison,OH
+8716,Sharonville,OH
+8717,Fremont,OH
+8718,Amherst,OH
+8719,Lynhurst,OH
+8720,Steubenville,OH
+8721,Willowick,OH
+8722,Bowling Green,OH
+8723,Bexley,OH
+8724,Bedford,OH
+8725,Miamisburg,OH
+8726,Oakwood,OH
+8727,Girard,OH
+8728,North Ridgeville,OH
+8729,Euclid,OH
+8730,Ashland,OH
+8731,Mason,OH
+8732,Reynoldsburg,OH
+8733,Upper Arlington,OH
+8734,Oregon,OH
+8735,Stow,OH
+8736,Broadview Hts,OH
+8737,Franklin,OH
+8738,Parma Hts,OH
+8739,West Carrolton City,OH
+8740,Reading,OH
+8741,Loveland,OH
+8742,Athens,OH
+8743,Kettering,OH
+8744,Worthington,OH
+8745,Dayton,OH
+8746,Lakewood,OH
+8747,Beachwood,OH
+8748,Englewood,OH
+8749,Blue Ash,OH
+8750,Austintown,OH
+8751,North Royalton,OH
+8752,Mayfield Hts,OH
+8753,North Olmsted,OH
+8754,Overlook Pace Manor,OH
+8755,Aurora,OH
+8756,Elyria,OH
+8757,Strongsville,OH
+8758,Lorain,OH
+8759,East Liverpool,OH
+8760,Blacklick Estates,OH
+8761,Napoleon,OH
+8762,Rocky River,OH
+8763,Bucyrus,OH
+8764,Westlake,OH
+8765,Bridgetown North,OH
+8766,Perry Hts,OH
+8767,Norton,OH
+8768,Conneaut,OH
+8769,Sidney,OH
+8770,St. Marys,OH
+8771,Urbana,OH
+8772,Galion,OH
+8773,Boardman,OH
+8774,Tallmadge,OH
+8775,Delaware,OH
+8776,Middletown,OH
+8777,Van Wert,OH
+8778,Cheviot,OH
+8779,Struthers,OH
+8780,Defiance,OH
+8781,Maple Hts,OH
+8782,Westerville,OH
+8783,University Hts,OH
+8784,Lebanon,OH
+8785,Fairfield,OH
+8786,Marietta,OH
+8787,Toledo,OH
+8788,Xenia,OH
+8789,Twinsburg,OH
+8790,South Euclid,OH
+8791,Norwood,OH
+8792,Warren,OH
+8793,Dover,OH
+8794,Wooster,OH
+8795,Richmond Hts,OH
+8796,Alliance,OH
+8797,Painesville,OH
+8798,Wilmington,OH
+8799,Willoughby Hills,OH
+8800,Grove City,OH
+8801,Maumee,OH
+8802,Circleville,OH
+8803,Trotwood,OH
+8804,Zanesville,OH
+8805,Northbrook,OH
+8806,Bedford Hts,OH
+8807,Parma,OH
+8808,Perrysburg,OH
+8809,Beaver Creek,OH
+8810,Gahanna,OH
+8811,Marion,OH
+8812,Lancaster,OH
+8813,Forestville,OH
+8814,Ashtabula,OH
+8815,Portage Lakes,OH
+8816,Columbus,OH
+8817,Marysville,OH
+8818,Brookpark,OH
+8819,Seven Hills,OH
+8820,Wapakoneta,OH
+8821,Centerville,OH
+8822,Washington,OH
+8823,Wadsworth,OH
+8824,Shaker Hts,OH
+8825,Bellafontaine,OH
+8826,Eastlake,OH
+8827,North Canton,OH
+8828,Newark,OH
+8829,North College Hill,OH
+8830,Campbell,OH
+8831,Ironton,OH
+8832,Huber Heights,OH
+8833,Warrensville Hts,OH
+8834,Montgomery,OH
+8835,Hamilton,OH
+8836,Fairborn,OH
+8837,Salem,OH
+8838,Brunswick,OH
+8839,Springdale,OH
+8840,Northview,OH
+8841,Mansfield,OH
+8842,Barberton,OH
+8843,Finneytown,OH
+8844,Norwalk,OH
+8845,Portsmouth,OH
+8846,Youngstown,OH
+8847,Brecksville,OH
+8848,Cleveland Hts,OH
+8849,Celina,OH
+8850,Kent,OH
+8851,Brooklyn,OH
+8852,Piqua,OH
+8853,Lima,OH
+8854,Springfield,OH
+8855,Chillicothe,OH
+8856,Troy,OH
+8857,Tiffin,OH
+8858,Mt. Vernon,OH
+8859,Sheffield Lake,OH
+8860,Sandusky,OH
+8861,Medina,OH
+8862,Shiloh,OH
+8863,Fairview Park,OH
+8864,Willoughby,OH
+8865,Greenville,OH
+8866,White Oak,OH
+8867,Garfield Hts,OH
+8868,Berea,OH
+8869,Massillon,OH
+8870,Cincinnati,OH
+8871,East Cleveland,OH
+8872,Solon,OH
+8873,Bay Village,OH
+8874,Akron,OH
+8875,Northridge,OH
+8876,Lincoln Village,OH
+8877,Dublin,OH
+8878,Ravenna,OH
+8879,Findlay,OH
+8880,Cuyahoga Falls,OH
+8881,Shelby,OH
+8882,Sylvania,OH
+8883,Cambridge,OH
+8884,Vermillion,OH
+8885,Whitehall,OH
+8886,Streetsboro,OH
+8887,New Philadelphia,OH
+8888,Niles,OH
+8889,Hilliard,OH
+8890,Middleburg Heights,OH
+8891,Canton,OH
+8892,Avon Lake,OH
+8960,Cushing,OK
+8961,Vinita,OK
+8962,Altus,OK
+8963,Woodward,OK
+8964,Warr Acres,OK
+8965,Marlow,OK
+8966,Tulsa,OK
+8967,Owasso,OK
+8968,Poteau,OK
+8969,Guthrie,OK
+8970,Oklahoma City,OK
+8971,Ada,OK
+8972,McAlester,OK
+8973,Bethany,OK
+8974,Perry,OK
+8975,Blackwell,OK
+8976,Noble,OK
+8977,Idabel,OK
+8978,Jenks,OK
+8979,Spencer,OK
+8980,Sapulpa,OK
+8981,Wagoner,OK
+8982,Hugo,OK
+8983,Weatherford,OK
+8984,Nichols Hills,OK
+8985,Mustang,OK
+8986,Lone Grove,OK
+8987,Skiatook,OK
+8988,Coweta,OK
+8989,Norman,OK
+8990,Okmulgee,OK
+8991,Tecumseh,OK
+8992,Seminole,OK
+8993,Anadarko,OK
+8994,Fort Sill,OK
+8995,Chickasha,OK
+8996,Clinton,OK
+8997,Bristow,OK
+8998,The Village,OK
+8999,Lawton,OK
+9000,Del City,OK
+9001,El Reno,OK
+9002,Kingfisher,OK
+9003,Shawnee,OK
+9004,Bartlesville,OK
+9005,Stillwater,OK
+9006,Harrah,OK
+9007,Durant,OK
+9008,Midwest City,OK
+9009,Pauls Valley,OK
+9010,Sallisaw,OK
+9011,Elk City,OK
+9012,Ardmore,OK
+9013,Duncan,OK
+9014,Hobart,OK
+9015,Glenpool,OK
+9016,Ponca City,OK
+9017,Guymon,OK
+9018,Sand Springs,OK
+9019,Edmond,OK
+9020,Muskogee,OK
+9021,Wewoka,OK
+9022,Henryetta,OK
+9023,Alva,OK
+9024,Sulphur,OK
+9025,Pryor Creek,OK
+9026,Yukon,OK
+9027,Miami,OK
+9028,Bixby,OK
+9029,Newcastle,OK
+9030,Grove,OK
+9031,Purcell,OK
+9032,Choctaw,OK
+9033,Tahlequah,OK
+9034,Moore,OK
+9035,Claremont,OK
+9036,Holdenville,OK
+9037,Frederick,OK
+9038,Enid,OK
+9039,Broken Arrow,OK
+9216,Wilsonville,OR
+9217,Grants Pass,OR
+9218,Tigard,OR
+9219,Albany,OR
+9220,Lake Oswego,OR
+9221,Hazelwood,OR
+9222,Klamath Falls,OR
+9223,Cornelius,OR
+9224,Oatfield,OR
+9225,Hermiston,OR
+9226,Roseburg North,OR
+9227,Sweet Home,OR
+9228,St. Helens,OR
+9229,River Road,OR
+9230,Baker,OR
+9231,Newport,OR
+9232,Newberg,OR
+9233,West Slope,OR
+9234,Powellhurst,OR
+9235,Rockcreek,OR
+9236,Aloha,OR
+9237,Cedar Hills,OR
+9238,Jennings Lodge,OR
+9239,Oak Hills,OR
+9240,Cedar Mill,OR
+9241,Ontario,OR
+9242,Monmouth,OR
+9243,Milwaukie,OR
+9244,Pendleton,OR
+9245,Roseburg,OR
+9246,Portland,OR
+9247,Forest Grove,OR
+9248,Hayesville,OR
+9249,Altamont,OR
+9250,Beaverton,OR
+9251,W Haven-Sylvan,OR
+9252,West Linn,OR
+9253,Salem,OR
+9254,La Grande,OR
+9255,Lebanon,OR
+9256,Dallas,OR
+9257,North Bend,OR
+9258,Bend,OR
+9259,Coos Bay,OR
+9260,Eugene,OR
+9261,McMinnville,OR
+9262,Keizer,OR
+9263,Gladstone,OR
+9264,Corvallis,OR
+9265,Tualatin,OR
+9266,Ashland,OR
+9267,Central Point,OR
+9268,Four Corners,OR
+9269,Cottage Grove,OR
+9270,Troutdale,OR
+9271,The Dalles,OR
+9272,Woodburn,OR
+9273,Medford,OR
+9274,Springfield,OR
+9275,Hillsboro,OR
+9276,Gar Home-Whitford,OR
+9277,Oregon City,OR
+9278,Raleigh Hills,OR
+9279,Canby,OR
+9280,Astoria,OR
+9281,Oak Grove,OR
+9282,Gresham,OR
+9283,Lincoln City,OR
+9284,Santa Clara,OR
+9285,Redmond,OR
+9472,Altoona,PA
+9473,Ephrata,PA
+9474,McCandless,PA
+9475,Penn Hills,PA
+9476,West Chester,PA
+9477,Indiana,PA
+9478,Robinson,PA
+9479,Lansdowne,PA
+9480,Carnot-Moon,PA
+9481,Pittston,PA
+9482,King of Prussia,PA
+9483,Butler,PA
+9484,Coatesville,PA
+9485,Hampton,PA
+9486,Monroeville,PA
+9487,Dormont,PA
+9488,Darby,PA
+9489,Lansdale,PA
+9490,Reading,PA
+9491,University Park,PA
+9492,Colonial Park,PA
+9493,Kingston,PA
+9494,Chambersburg,PA
+9495,New Kensington,PA
+9496,Willow Grove,PA
+9497,Progress,PA
+9498,South Park,PA
+9499,Levittown,PA
+9500,Fullerton,PA
+9501,Philadelphia,PA
+9502,Horsham,PA
+9503,Waynesboro,PA
+9504,Middletown,PA
+9505,Plum,PA
+9506,Harrison,PA
+9507,West Norriton,PA
+9508,Berwick,PA
+9509,Drexel Hill,PA
+9510,Norristown,PA
+9511,Elizabethtown,PA
+9512,Swissvale,PA
+9513,Philadelphia,PA
+9514,Hermitage,PA
+9515,Wilkes-Barre,PA
+9516,Morrisville,PA
+9517,Yeadon,PA
+9518,Nanticoke,PA
+9519,Hazleton,PA
+9520,Bradford,PA
+9521,Whitehall,PA
+9522,Mechanicsburg,PA
+9523,Munhall,PA
+9524,Easton,PA
+9525,Jeannette,PA
+9526,Oil City,PA
+9527,Williamsport,PA
+9528,Wilkinsburg,PA
+9529,Woodlyn,PA
+9530,Chester,PA
+9531,Washington,PA
+9532,Lancaster,PA
+9533,Pottsville,PA
+9534,Radnor Township,PA
+9535,Nether Providence,PA
+9536,Shaler Township,PA
+9537,York,PA
+9538,North Versailles,PA
+9539,Murrysville,PA
+9540,Clairton,PA
+9541,Sunbury,PA
+9542,Lebanon,PA
+9543,Allentown,PA
+9544,Columbia,PA
+9545,Upper St. Clair,PA
+9546,Aliquippa,PA
+9547,Phoenixville,PA
+9548,Hershey,PA
+9549,Emmaus,PA
+9550,Ross Township,PA
+9551,Croydon,PA
+9552,Brentwood,PA
+9553,Meadville,PA
+9554,Pottstown,PA
+9555,Lewistown,PA
+9556,Bristol,PA
+9557,Mount Lebanon,PA
+9558,Springfield,PA
+9559,Sharon,PA
+9560,Pittsburgh,PA
+9561,Warren,PA
+9562,West Mifflin,PA
+9563,Latrobe,PA
+9564,Johnstown,PA
+9565,Uniontown,PA
+9566,Bethlehem,PA
+9567,Scranton,PA
+9568,McKeesport,PA
+9569,Jefferson,PA
+9570,Beaver Falls,PA
+9571,Broomall,PA
+9572,Scott Township,PA
+9573,Monessen,PA
+9574,Harrisburg,PA
+9575,Upper Providence,PA
+9576,Carnegie,PA
+9577,Bloomsburg,PA
+9578,Carbondale,PA
+9579,Franklin Park,PA
+9580,Baldwin,PA
+9581,State College,PA
+9582,Greensburg,PA
+9583,Philadelphia,PA
+9584,Dunmore,PA
+9585,Bethel Park,PA
+9586,Ardmore,PA
+9587,New Castle,PA
+9588,Carlisle,PA
+9589,Lower Burrell,PA
+9590,East Norriton,PA
+9591,Darby Township,PA
+9592,Hanover,PA
+9593,Erie,PA
+9594,Economy,PA
+9728,Kingston,RI
+9729,Cranston,RI
+9730,Narragansett Pier,RI
+9731,Barrington,RI
+9732,Harrisville,RI
+9733,Newport,RI
+9734,Pascoag,RI
+9735,Providence,RI
+9736,Warwick,RI
+9737,Melville,RI
+9738,Hope Valley,RI
+9739,Bristol,RI
+9740,North Providence,RI
+9741,Westerly,RI
+9742,Ashaway,RI
+9743,Tiverton,RI
+9744,Central Falls,RI
+9745,West Warwick,RI
+9746,Cumberland Hill,RI
+9747,Newport East,RI
+9748,Bradford,RI
+9749,Wkfield-Peacedale,RI
+9750,Woonsocket,RI
+9751,Valley Falls,RI
+9752,Greenville,RI
+9753,East Providence,RI
+9754,Pawtucket,RI
+9984,Mullins,SC
+9985,N Myrtle Beach,SC
+9986,Anderson,SC
+9987,Spartanburg,SC
+9988,Florence,SC
+9989,Laurens,SC
+9990,Garden City,SC
+9991,Darlington,SC
+9992,West Columbia,SC
+9993,Marion,SC
+9994,Bennettsville,SC
+9995,Ladson,SC
+9996,Wade Hampton,SC
+9997,Allendale,SC
+9998,Burton,SC
+9999,Union,SC
+10000,Homeland Park,SC
+10001,Hanahan,SC
+10002,Fountain Inn,SC
+10003,Orangeburg,SC
+10004,Cayce,SC
+10005,Goose Creek,SC
+10006,Clinton,SC
+10007,Oak Grove,SC
+10008,Mount Pleasant,SC
+10009,Sans Souci,SC
+10010,Red Hill,SC
+10011,Georgetown,SC
+10012,Belvedere,SC
+10013,Newberry,SC
+10014,Forest Acres,SC
+10015,Aiken,SC
+10016,Easley,SC
+10017,Gantt,SC
+10018,Simpsonville,SC
+10019,Greer,SC
+10020,Dentsville,SC
+10021,Cheraw,SC
+10022,Greenwood,SC
+10023,Sumter,SC
+10024,North Charleston,SC
+10025,Clearwater,SC
+10026,Seven Oaks,SC
+10027,Centerville,SC
+10028,Barnwell,SC
+10029,Camden,SC
+10030,Gaffney,SC
+10031,Irmo,SC
+10032,Rock Hill,SC
+10033,Seneca,SC
+10034,North Augusta,SC
+10035,Myrtle Beach,SC
+10036,Welcome,SC
+10037,Fort Mill,SC
+10038,Hilton Head Island,SC
+10039,South Sumter,SC
+10040,Piedmont,SC
+10041,St. Andrews,SC
+10042,Summerville,SC
+10043,Belton,SC
+10044,Walterboro,SC
+10045,Taylors,SC
+10046,Woodruff,SC
+10047,Clemson,SC
+10048,Moncks Corner,SC
+10049,Berea,SC
+10050,Conway,SC
+10051,Lake City,SC
+10052,Parris Island,SC
+10053,Socastee,SC
+10054,Brookdale,SC
+10055,York,SC
+10056,Laurel Bay,SC
+10057,Hartsville,SC
+10058,Manning,SC
+10059,Woodfield,SC
+10060,Lancaster,SC
+10061,Beaufort,SC
+10062,Dillon,SC
+10063,Greenville,SC
+10064,Columbia,SC
+10065,Charleston,SC
+10066,Mauldin,SC
+10067,Chester,SC
+10068,Red Bank,SC
+10069,Batesburg,SC
+10070,Valencia Heights,SC
+10071,Dunean,SC
+10072,Abbeville,SC
+10073,Parker,SC
+10240,Sioux Falls,SD
+10241,Huron,SD
+10242,Rapid City,SD
+10243,Brookings,SD
+10244,Watertown,SD
+10245,Madison,SD
+10246,Aberdeen,SD
+10247,Yankton,SD
+10248,Pierre,SD
+10249,Pine Ridge,SD
+10250,Hot Springs,SD
+10251,Box Elder,SD
+10252,Redfield,SD
+10253,Rapid Valley,SD
+10254,Vermillion,SD
+10255,Brandon,SD
+10256,North Spearfish,SD
+10257,Lead,SD
+10258,Sturgis,SD
+10259,Canton,SD
+10260,Mitchell,SD
+10261,Spearfish,SD
+10262,Winner,SD
+10263,Dell Rapids,SD
+10264,Chamberlain,SD
+10265,Mobridge,SD
+10266,Milbank,SD
+10267,Flandreau,SD
+10268,Belle Fourche,SD
+10496,Sevierville,TN
+10497,Lebanon,TN
+10498,Franklin,TN
+10499,Lenoir City,TN
+10500,Alcoa,TN
+10501,Sparta,TN
+10502,Lawrenceburg,TN
+10503,Harriman,TN
+10504,Erwin,TN
+10505,Powell,TN
+10506,Maryville,TN
+10507,McKenzie,TN
+10508,Goodlettsville,TN
+10509,Jackson,TN
+10510,Humboldt,TN
+10511,Collegedale,TN
+10512,Livingston,TN
+10513,Brownsville,TN
+10514,Clinton,TN
+10515,Milan,TN
+10516,Paris,TN
+10517,Huntingdon,TN
+10518,Johnson City,TN
+10519,Crossville,TN
+10520,Clarksville,TN
+10521,Red Bank,TN
+10522,Farragut,TN
+10523,Rogersville,TN
+10524,Tullahoma,TN
+10525,Forest Hills,TN
+10526,Newport,TN
+10527,Murfreesboro,TN
+10528,Eagleton Village,TN
+10529,South Cleveland,TN
+10530,Kingsport,TN
+10531,Morristown,TN
+10532,Oak Ridge,TN
+10533,East Ridge,TN
+10534,Bristol,TN
+10535,Hohenwald,TN
+10536,Pine Crest,TN
+10537,Millington,TN
+10538,Winchester,TN
+10539,Colonial Heights,TN
+10540,Loudon,TN
+10541,Oak Hill,TN
+10542,Lewisburg,TN
+10543,Ooltewah,TN
+10544,Bloomingdale,TN
+10545,Waverly,TN
+10546,Hendersonville,TN
+10547,Dyersburg,TN
+10548,East Brainerd,TN
+10549,Seymour,TN
+10550,Nashville-Davidson,TN
+10551,Harrison,TN
+10552,Memphis,TN
+10553,Smithville,TN
+10554,Shelbyville,TN
+10555,Athens,TN
+10556,Union City,TN
+10557,Signal Mountain,TN
+10558,McMinnville,TN
+10559,Collierville,TN
+10560,Sweetwater,TN
+10561,Savannah,TN
+10562,Mount Pleasant,TN
+10563,Selmer,TN
+10564,Ripley,TN
+10565,Martin,TN
+10566,Mount Juliet,TN
+10567,Dayton,TN
+10568,Greeneville,TN
+10569,Gallatin,TN
+10570,Church Hill,TN
+10571,Dunlap,TN
+10572,Bolivar,TN
+10573,Springfield,TN
+10574,Chattanooga,TN
+10575,Trenton,TN
+10576,Columbia,TN
+10577,Green Hill,TN
+10578,Kingston,TN
+10579,Covington,TN
+10580,Fayetteville,TN
+10581,LaVergne,TN
+10582,Henderson,TN
+10583,Etowah,TN
+10584,Rockwood,TN
+10585,Cleveland,TN
+10586,Manchester,TN
+10587,Elizabethton,TN
+10588,LaFollette,TN
+10589,Fairview,TN
+10590,Soddy-Daisy,TN
+10591,Halls,TN
+10592,Portland,TN
+10593,Pulaski,TN
+10594,Germantown,TN
+10595,Cookville,TN
+10596,Middle Valley,TN
+10597,Smyrna,TN
+10598,Jefferson City,TN
+10599,Lynchburg,TN
+10600,Brentwood,TN
+10601,Knoxville,TN
+10602,Lexington,TN
+10603,Bartlett,TN
+10604,Dickson,TN
+10605,Mount Carmel,TN
+10752,Nacogdoches,TX
+10753,El Campo,TX
+10754,Mineral Wells,TX
+10755,Uvalde,TX
+10756,Orange,TX
+10757,Aransas Pass,TX
+10758,Beaumont,TX
+10759,Irving,TX
+10760,Woodway,TX
+10761,San Benito,TX
+10762,San Antonio,TX
+10763,Fort Stockton,TX
+10764,South Houston,TX
+10765,Longview,TX
+10766,Watauga,TX
+10767,Duncanville,TX
+10768,Highland Village,TX
+10769,San Antonio,TX
+10770,Bedford,TX
+10771,Burkburnett,TX
+10772,Seguin,TX
+10773,Grand Prairie,TX
+10774,Weslaco,TX
+10775,Gatesville,TX
+10776,Andrews,TX
+10777,Ennis,TX
+10778,Brownsville,TX
+10779,Lamesa,TX
+10780,N Richland Hills,TX
+10781,Mount Pleasant,TX
+10782,Pharr,TX
+10783,Harlingen,TX
+10784,Bryan,TX
+10785,Roma,TX
+10786,Pearland,TX
+10787,Port Lavaca,TX
+10788,Vernon,TX
+10789,Coppell,TX
+10790,Cleburne,TX
+10791,San Angelo,TX
+10792,Wharton,TX
+10793,Humble,TX
+10794,Lake Jackson,TX
+10795,Henderson,TX
+10796,Portland,TX
+10797,West University,TX
+10798,The Colony,TX
+10799,Aldine,TX
+10800,San Juan,TX
+10801,Sugar Land,TX
+10802,Fort Worth,TX
+10803,Midland,TX
+10804,Monahans,TX
+10805,Texas City,TX
+10806,Colleyville,TX
+10807,San Antonio,TX
+10808,Dallas,TX
+10809,Seagoville,TX
+10810,Burleson,TX
+10811,Canyon,TX
+10812,Eagle Pass,TX
+10813,Palestine,TX
+10814,Jollyville,TX
+10815,Coriscana,TX
+10816,Hewitt,TX
+10817,McKinney,TX
+10818,Anderson Mill,TX
+10819,Waxahachie,TX
+10820,Pampa,TX
+10821,Greenville,TX
+10822,Brownfield,TX
+10823,Alamo,TX
+10824,Denison,TX
+10825,Stafford,TX
+10826,Haltom City,TX
+10827,Marshall,TX
+10828,Richland Hills,TX
+10829,Terrell,TX
+10830,Sherman,TX
+10831,Plainview,TX
+10832,Nederland,TX
+10833,Brenham,TX
+10834,Plano,TX
+10835,Liberty,TX
+10836,Katy,TX
+10837,Bridge City,TX
+10838,Copperas Cove,TX
+10839,Pleasanton,TX
+10840,Snyder,TX
+10841,Carrolton,TX
+10842,Kerrville,TX
+10843,Live Oak,TX
+10844,Alvin,TX
+10845,Hillsboro,TX
+10846,Lubbock,TX
+10847,Wylie,TX
+10848,College Station,TX
+10849,Beeville,TX
+10850,Stephenville,TX
+10851,Temple,TX
+10852,Del Rio,TX
+10853,Zapata,TX
+10854,Port Neches,TX
+10855,Cedar Hill,TX
+10856,Angleton,TX
+10857,Dallas,TX
+10858,Amarillo,TX
+10859,Belton,TX
+10860,Jacksonville,TX
+10861,Borger,TX
+10862,Robinson,TX
+10863,Leon Valley,TX
+10864,Lockhart,TX
+10865,Kingsville,TX
+10866,Dickinson,TX
+10867,Athens,TX
+10868,Cloverleaf,TX
+10869,Dumas,TX
+10870,League City,TX
+10871,Harker Heights,TX
+10872,Donna,TX
+10873,Perryton,TX
+10874,Abilene,TX
+10875,Weatherford,TX
+10876,Lancaster,TX
+10877,Richardson,TX
+10878,Missouri City,TX
+10879,Crystal City,TX
+10880,Socorro,TX
+10881,Pecos,TX
+10882,Bay City,TX
+10883,Spring,TX
+10884,Deer Park,TX
+10885,First Colony,TX
+10886,Farmers Branch,TX
+10887,Converse,TX
+10888,Victoria,TX
+10889,Santa Fe,TX
+10890,Houston,TX
+10891,Clute,TX
+10892,Highland Park,TX
+10893,Baytown,TX
+10894,Addison,TX
+10895,Paris,TX
+10896,Kilgore,TX
+10897,Wells Branch,TX
+10898,Killeen,TX
+10899,Mansfield,TX
+10900,Edinburg,TX
+10901,Freeport,TX
+10902,Arlington,TX
+10903,Corpus Christi,TX
+10904,Austin,TX
+10905,Friendswood,TX
+10906,San Marcos,TX
+10907,Robstown,TX
+10908,Alice,TX
+10909,Houston,TX
+10910,DeSoto,TX
+10911,Denton,TX
+10912,Bellaire,TX
+10913,Azle,TX
+10914,El Paso,TX
+10915,Allen,TX
+10916,Euless,TX
+10917,Galveston,TX
+10918,Pasadena,TX
+10919,Brownwood,TX
+10920,Mesquite,TX
+10921,Kirby,TX
+10922,Port Arthur,TX
+10923,Odessa,TX
+10924,West Odessa,TX
+10925,Richmond,TX
+10926,Garland,TX
+10927,Graham,TX
+10928,Pecan Grove,TX
+10929,Channelview,TX
+10930,McAllen,TX
+10931,Georgetown,TX
+10932,Vidor,TX
+10933,Kingwood,TX
+10934,Waco,TX
+10935,Hurst,TX
+10936,Huntsville,TX
+10937,Sweetwater,TX
+10938,Hereford,TX
+10939,Round Rock,TX
+10940,Bellmead,TX
+10941,Cleveland,TX
+10942,Benbrook,TX
+10943,Rockwall,TX
+10944,Tyler,TX
+10945,Laredo,TX
+10946,Rosenberg,TX
+10947,Taylor,TX
+10948,New Braunfels,TX
+10949,Lewisville,TX
+10950,Mission Bend,TX
+10951,Conroe,TX
+10952,The Woodlands,TX
+10953,La Porte,TX
+10954,Houston,TX
+10955,University Park,TX
+10956,Schertz,TX
+10957,Lufkin,TX
+10958,Texarkana,TX
+10959,Galena Park,TX
+10960,Keller,TX
+10961,Sagninaw,TX
+10962,Forest Hill,TX
+10963,Wichita Falls,TX
+10964,La Marque,TX
+10965,Fort Hood,TX
+10966,Sulphur Springs,TX
+10967,Universal City,TX
+10968,Big Spring,TX
+10969,Raymondville,TX
+10970,Rio Grande City,TX
+10971,Jacinto City,TX
+10972,Baclh Springs,TX
+10973,Groves,TX
+10974,White Settlement,TX
+10975,Mission,TX
+10976,Southlake,TX
+10977,Grapevine,TX
+10978,Dallas,TX
+10979,Rendon,TX
+10980,Levelland,TX
+10981,Flower Mound,TX
+10982,Rowlett,TX
+10983,Mercedes,TX
+10984,Canyon Lake,TX
+10985,Fort Bliss,TX
+10986,Gainesville,TX
+11008,North Ogden,UT
+11009,Kaysville,UT
+11010,Salt Lake City,UT
+11011,Union,UT
+11012,Cottonwood Hts,UT
+11013,Mount Olympus,UT
+11014,Holladay-Cottonwd,UT
+11015,Lindon,UT
+11016,Magna,UT
+11017,Fruit Heights,UT
+11018,Orem,UT
+11019,Pleasant Grove,UT
+11020,Woods Cross,UT
+11021,Roosevelt,UT
+11022,Riverdale,UT
+11023,Cottonwood West,UT
+11024,South Ogden,UT
+11025,West Valley City,UT
+11026,Grantsville,UT
+11027,Park City,UT
+11028,Tremonton,UT
+11029,Ogden,UT
+11030,Syracuse,UT
+11031,Vernal,UT
+11032,Smithfield,UT
+11033,Spanish Fork,UT
+11034,Val Verda,UT
+11035,Hurricane,UT
+11036,Moab,UT
+11037,Clearfield,UT
+11038,Provo,UT
+11039,Washington,UT
+11040,Riverton,UT
+11041,West Point,UT
+11042,Clinton,UT
+11043,St. George,UT
+11044,Richfield,UT
+11045,North Salt Lake,UT
+11046,Ephraim,UT
+11047,Draper,UT
+11048,Canyon Rim,UT
+11049,Springville,UT
+11050,Sandy,UT
+11051,Tooele,UT
+11052,Logan,UT
+11053,Washington Ter,UT
+11054,North Logan,UT
+11055,Taylorsville-Bennion,UT
+11056,Bountiful,UT
+11057,West Bountiful,UT
+11058,Kearns,UT
+11059,Murray,UT
+11060,American Fork,UT
+11061,Brigham City,UT
+11062,East Millcreek,UT
+11063,Payson,UT
+11064,Highland,UT
+11065,South Salt Lake,UT
+11066,Cottonwood Crk,UT
+11067,White City,UT
+11068,Lehi,UT
+11069,Hyrum,UT
+11070,Cedar City,UT
+11071,Pleasant View,UT
+11072,Nephi,UT
+11073,Layton,UT
+11074,Heber,UT
+11075,Sunset,UT
+11076,South Jordan,UT
+11077,Oquirrh,UT
+11078,Alpine,UT
+11079,Hooper,UT
+11080,Centerville,UT
+11081,Price,UT
+11082,Midvale,UT
+11083,Farmington,UT
+11084,Millcreek,UT
+11085,West Jordan,UT
+11086,Mapleton,UT
+11087,Roy,UT
+11264,Bristol,VT
+11265,Northfield,VT
+11266,West Rutland,VT
+11267,Burlington,VT
+11268,Morrisville,VT
+11269,West Brattleboro,VT
+11270,Winooski,VT
+11271,Essex Junction,VT
+11272,Swanton,VT
+11273,Wilder,VT
+11274,Montpelier,VT
+11275,Brattleboro,VT
+11276,Waterbury,VT
+11277,Milton,VT
+11278,St. Albans,VT
+11279,South Burlington,VT
+11280,Bellows Falls,VT
+11281,Vergennes,VT
+11282,White River Junct,VT
+11283,Springfield,VT
+11284,Barre,VT
+11285,St. Johnsbury,VT
+11286,Newport,VT
+11287,Middlebury,VT
+11288,Graniteville,VT
+11289,Bennington,VT
+11290,Poultney,VT
+11291,Fair Haven,VT
+11292,Brandon,VT
+11293,Rutland,VT
+11520,Dale City,VA
+11521,Springfield,VA
+11522,Alexandria,VA
+11523,East Highland Park,VA
+11524,Christiansburg,VA
+11525,Groveton,VA
+11526,Madison Heights,VA
+11527,Jefferson,VA
+11528,Leesburg,VA
+11529,North Springfield,VA
+11530,West Springfield,VA
+11531,Chesapeake,VA
+11532,Oakton,VA
+11533,Richmond,VA
+11534,Martinsville,VA
+11535,Mantua,VA
+11536,Lake Ridge,VA
+11537,West Gate,VA
+11538,Falls Church,VA
+11539,Cave Spring,VA
+11540,Dunn Loring,VA
+11541,Gloucester Point,VA
+11542,Hopewell,VA
+11543,Danville,VA
+11544,Wytheville,VA
+11545,Fredericksburg,VA
+11546,Franklin,VA
+11547,Marion,VA
+11548,Fort Hunt,VA
+11549,Colonial Heights,VA
+11550,Mount Vernon,VA
+11551,Bailey's Crossroads,VA
+11552,Fort Lee,VA
+11553,Wolf Trap,VA
+11554,Radford,VA
+11555,Norfolk,VA
+11556,Seven Corners,VA
+11557,Waynesboro,VA
+11558,Reston,VA
+11559,Montclair,VA
+11560,Laurel,VA
+11561,Lynchburg,VA
+11562,Idylwood,VA
+11563,Centreville,VA
+11564,Timberlake,VA
+11565,Rose Hill,VA
+11566,Portsmouth,VA
+11567,Roanoke,VA
+11568,Virginia Beach,VA
+11569,Bon Air,VA
+11570,Bristol,VA
+11571,Belle Haven,VA
+11572,Tuckahoe,VA
+11573,Sugarland Run,VA
+11574,South Boston,VA
+11575,Annandale,VA
+11576,Vienna,VA
+11577,Huntington,VA
+11578,Newport News,VA
+11579,Lorton,VA
+11580,Pulaski,VA
+11581,Chantilly,VA
+11582,Galax,VA
+11583,Univeristy Heights,VA
+11584,Hollins,VA
+11585,Franconia,VA
+11586,Glen Allen,VA
+11587,Williamsburg,VA
+11588,Dumbarton,VA
+11589,Hybla Valley,VA
+11590,Culpeper,VA
+11591,Newington,VA
+11592,Great Falls,VA
+11593,Herndon,VA
+11594,Staunton,VA
+11595,Sterling,VA
+11596,Abingdon,VA
+11597,Manassas Park,VA
+11598,Lincolnia,VA
+11599,Countryside,VA
+11600,Poquoson,VA
+11601,Manassas,VA
+11602,McLean,VA
+11603,Vinton,VA
+11604,Covington,VA
+11605,Sudley,VA
+11606,Merrifield,VA
+11607,Charlottesville,VA
+11608,Burke,VA
+11609,Blacksburg,VA
+11610,Winchester,VA
+11611,Harrisonburg,VA
+11612,Petersburg,VA
+11613,Chester,VA
+11614,Salem,VA
+11615,Suffolk,VA
+11616,Highland Springs,VA
+11617,Front Royal,VA
+11618,Lakeside,VA
+11619,Arlington,VA
+11620,Quantico Station,VA
+11621,Lake Barcroft,VA
+11622,Hampton,VA
+11623,Mechanicsville,VA
+11624,Lexington,VA
+11625,Woodbridge,VA
+11626,Fairfax,VA
+11627,Collinsville,VA
+11628,Tysons Corner,VA
+11629,Fort Belvoir,VA
+11776,Black Diamond,WA
+11777,Aberdeen,WA
+11778,Centralia,WA
+11779,Walla Walla,WA
+11780,Issaquah,WA
+11781,Lynnwood,WA
+11782,Longview,WA
+11783,Lacey,WA
+11784,Orchards South,WA
+11785,Silver Lk-Fircrest,WA
+11786,South Hill,WA
+11787,Oak Harbor,WA
+11788,Lakewood,WA
+11789,Auburn,WA
+11790,Dishman,WA
+11791,Olympia,WA
+11792,White Center,WA
+11793,Ridgecrest,WA
+11794,North Marysville,WA
+11795,Sea-Tac,WA
+11796,Sunnyside,WA
+11797,Bryn Mawr-Skyway,WA
+11798,Lake Serene,WA
+11799,Vancouver,WA
+11800,Maple Valley,WA
+11801,Tukwila,WA
+11802,Edgewood-N Hill,WA
+11803,Bothell,WA
+11804,Edmonds,WA
+11805,Everett,WA
+11806,W Lake Stevens,WA
+11807,Puyallup,WA
+11808,Bellevue,WA
+11809,E Wenatchee Bch,WA
+11810,Kelso,WA
+11811,Sahalee,WA
+11812,Bellingham,WA
+11813,Mercer Island,WA
+11814,Paine Field,WA
+11815,Pine Lake,WA
+11816,Salmon Creek,WA
+11817,Ellensburg,WA
+11818,Kingsgate,WA
+11819,Redmond,WA
+11820,Marysville,WA
+11821,Port Angeles,WA
+11822,Spokane,WA
+11823,Pullman,WA
+11824,North Creek,WA
+11825,Moses Lake,WA
+11826,Tacoma,WA
+11827,Riverton,WA
+11828,Sultan,WA
+11829,University Place,WA
+11830,Spanaway,WA
+11831,Richland,WA
+11832,Esperance,WA
+11833,Kirkland,WA
+11834,Parkland,WA
+11835,Renton,WA
+11836,Kent,WA
+11837,Fort Lewis,WA
+11838,Mountlake Terrace,WA
+11839,Evergreen,WA
+11840,Minnehaha,WA
+11841,Elk Plain,WA
+11842,Lakeland South,WA
+11843,Opportunity,WA
+11844,Martha Lake,WA
+11845,Anacortes,WA
+11846,Seattle,WA
+11847,Cascade-Fairwood,WA
+11848,Covington,WA
+11849,Federal Way,WA
+11850,East Renton,WA
+11851,Richmond Highlands,WA
+11852,Burien,WA
+11853,Yakima,WA
+11854,Kennewick,WA
+11855,Wenatchee,WA
+11856,Hoquiam,WA
+11857,Bremerton,WA
+11858,Woodinville,WA
+11859,Lakeland North,WA
+11860,Alderwood Manor,WA
+11861,Pasco,WA
+11862,Harbour Pointe,WA
+11863,Mount Vernon,WA
+11864,Des Moines,WA
+11865,East Hill-Meridian,WA
+11866,Newport Hills,WA
+11867,Tumwater,WA
+11868,Kenmore,WA
+12032,Bradley,WV
+12033,Summersville,WV
+12034,Parkersburg,WV
+12035,Charles Town,WV
+12036,Charleston,WV
+12037,Bridgeport,WV
+12038,Pea Ridge,WV
+12039,Shinnston,WV
+12040,Williamson,WV
+12041,Ripley,WV
+12042,Kenova,WV
+12043,Hooverson Heights,WV
+12044,Weston,WV
+12045,Weirton,WV
+12046,Moundsville,WV
+12047,Princeton,WV
+12048,Lewisburg,WV
+12049,Grafton,WV
+12050,Ravenswood,WV
+12051,Harts,WV
+12052,Dunbar,WV
+12053,Philippi,WV
+12054,Bluefield,WV
+12055,Teays Valley,WV
+12056,Clarksburg,WV
+12057,Amherstdale,WV
+12058,Point Pleasant,WV
+12059,Barboursville,WV
+12060,Richwood,WV
+12061,Hinton,WV
+12062,St. Marys,WV
+12063,McMechen,WV
+12064,Follansbee,WV
+12065,Mannington,WV
+12066,Milton,WV
+12067,New Martinsville,WV
+12068,Wheeling,WV
+12069,Keyser,WV
+12070,Montgomery,WV
+12071,Huntington,WV
+12072,Westover,WV
+12073,Farimont,WV
+12074,Mt Gay-Shamrock,WV
+12075,Spencer,WV
+12076,Hurricance,WV
+12077,Beckley,WV
+12078,Welch,WV
+12079,Pinch,WV
+12080,Logan,WV
+12081,Paden City,WV
+12082,St. Albans,WV
+12083,Vienna,WV
+12084,Kingwood,WV
+12085,Culloden,WV
+12086,Petersburg,WV
+12087,Martinsburg,WV
+12088,White Sulphur,WV
+12089,Oak Hill,WV
+12090,Salem,WV
+12091,Coal Fork,WV
+12092,Blennerhassett,WV
+12093,Moorefield,WV
+12094,Wellsburg,WV
+12095,Sissonville,WV
+12096,Madison,WV
+12097,Bethlehem,WV
+12098,Cheat Lake,WV
+12099,South Charleston,WV
+12100,Elkins,WV
+12101,Brookhaven,WV
+12102,Ranson,WV
+12103,Mullens,WV
+12104,Williamstown,WV
+12105,Nitro,WV
+12106,Morgantown,WV
+12107,Buckhannon,WV
+12108,Fayetteville,WV
+12109,Chester,WV
+12110,Crab Orchard,WV
+12111,Cross Lanes,WV
+12288,Kenosha,WI
+12289,Stevens Point,WI
+12290,Oak Creek,WI
+12291,Shorewood,WI
+12292,Marshfield,WI
+12293,Beaver Dam,WI
+12294,Superior,WI
+12295,Franklin,WI
+12296,Menomonee Falls,WI
+12297,Mequon,WI
+12298,Neenah,WI
+12299,Green Bay,WI
+12300,La Crosse,WI
+12301,Menasha,WI
+12302,Eau Claire,WI
+12303,Beloit,WI
+12304,Menomonie,WI
+12305,Two Rivers,WI
+12306,Wausau,WI
+12307,Appleton,WI
+12308,Sheboygan,WI
+12309,Fitchburg,WI
+12310,West Bend,WI
+12311,Muskego,WI
+12312,Allouez,WI
+12313,Greendale,WI
+12314,Germantown,WI
+12315,Waukesha,WI
+12316,De Pere,WI
+12317,Watertown,WI
+12318,Manitowoc,WI
+12319,Brookfield,WI
+12320,Wisconsin Rapids,WI
+12321,Sun Prairie,WI
+12322,New Berlin,WI
+12323,Milwaukee,WI
+12324,Cudahy,WI
+12325,Glendale,WI
+12326,West Allis,WI
+12327,South Milwaukee,WI
+12328,Oshkosh,WI
+12329,Whitefish Bay,WI
+12330,Janesville,WI
+12331,Madison,WI
+12332,Fond du Lac,WI
+12333,Ashwaubenon,WI
+12334,Middleton,WI
+12335,Racine,WI
+12336,Wauwatosa,WI
+12337,Greenfield,WI
+12544,Kemmerer,WY
+12545,Torrington,WY
+12546,North Rock Spgs,WY
+12547,Casper,WY
+12548,Evanston,WY
+12549,Laramie,WY
+12550,South Greeley,WY
+12551,Rock Springs,WY
+12552,Greybull,WY
+12553,Lovell,WY
+12554,Fox Farm-College,WY
+12555,Sheridan,WY
+12556,Mills,WY
+12557,Lusk,WY
+12558,Evansville,WY
+12559,Jackson,WY
+12560,Cheyenne,WY
+12561,Glenrock,WY
+12562,Green River,WY
+12563,Lyman,WY
+12564,Ranchettes,WY
+12565,Newcastle,WY
+12566,Thermopolis,WY
+12567,Wheatland,WY
+12568,Saratoga,WY
+12569,Rawlins,WY
+12570,Powell,WY
+12571,Afton,WY
+12572,Cody,WY
+12573,Worland,WY
+12574,Douglas,WY
+12575,Buffalo,WY
+12576,Gillette,WY
+12577,Riverton,WY
+12578,Lander,WY
+12800,Peterborough,CN
+12801,Calgary,CN
+12802,Windsor,CN
+12803,Winnipeg,CN
+12804,Halifax,CN
+12805,Edmonton,CN
+12806,Barrie,CN
+12807,London,CN
+12808,Montreal,CN
+12809,Regina,CN
+12810,St. Cath-Niagara,CN
+12811,Toronto,CN
+12812,Ottawa-Hull,CN
+12813,Victoria,CN
+12814,Vancouver,CN
+12815,Kitchener,CN
+12816,Oshawa,CN
+12817,Hamilton,CN
+12818,Saskatoon,CN
+12819,Abbotsford,CN
+12820,Quebec,CN
+13056,Washington,DC

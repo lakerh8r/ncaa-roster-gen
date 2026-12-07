@@ -83,6 +83,8 @@ def _set_player_row(t, rec, p, attrs, base_db=None):
     t.set_int(rec, "PRSD", 1 if p.get("redshirt") else 0)
     t.set_int(rec, "PHGT", p.get("height", 72))
     t.set_int(rec, "PJEN", p.get("jersey", 0) or 0)
+    if p.get("hometown_code") is not None:
+        t.set_int(rec, "RCHD", p["hometown_code"])
     for k, v in (attrs or {}).items():
         try:
             t.set_int(rec, k, int(v))
