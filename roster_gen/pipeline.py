@@ -58,6 +58,57 @@ def _class_to_year(cls, exp):
     return min(4, exp or 0)
 
 
+# A team counts as "in season" once this many of its players have stats for
+# the target season. Below it (preseason, or a run for a future year) nobody
+# is expected to have current stats, so their absence means nothing.
+IN_SEASON_MIN_PLAYERS = 15
+
+
+def _season_in_progress(cand, season):
+    """True when enough of a team's players already have `season` stats."""
+    key = str(season)
+    n = sum(1 for p in cand if key in (p.get("_stats_raw") or {}))
+    return n >= IN_SEASON_MIN_PLAYERS
+
+
+def _keep_player(p, season, in_progress=False):
+    """Decide whether an ESPN roster entry belongs on the generated roster.
+
+    Returns (keep, reason); reason is only meaningful when keep is False.
+    """
+    prior = season - 1
+    cls = (p.get("_class") or "").upper()
+    is_fr = cls.startswith("FR") or (p.get("experience") or 0) == 0
+    is_underclass = cls.startswith("SO") or cls.startswith("JR") or cls.startswith("FR")
+    is_sr_grad = cls.startswith("SR") or cls.startswith("GR") or "5" in cls or "6" in cls
+    is_upperclass = cls.startswith("JR") or is_sr_grad
+    st = p.get("_stats_raw") or {}
+    seasons = [int(s) for s in st.keys() if s.isdigit()]
+    has_current = str(season) in st
+    has_prior = str(prior) in st
+    has_recent = any(s >= season - 2 for s in seasons)
+    espn_status = (p.get("_status") or "active").lower()
+
+    if espn_status in ("inactive", "out", "suspended"):
+        return False, "inactive"
+    if is_fr or has_current:
+        return True, ""
+    # Late season: the team's games are on the books, so an upperclassman who
+    # recorded stats in an earlier season but none this year has almost
+    # certainly left, been hurt all year, or stopped playing, even though
+    # ESPN still lists him. Players with no stats ever (most linemen) are
+    # unaffected.
+    if in_progress and is_upperclass and seasons:
+        return False, f"no {season} stats"
+    if is_underclass:
+        return True, ""
+    if is_sr_grad and (has_prior or has_recent or not seasons):
+        return True, ""
+    if is_sr_grad:
+        return False, "graduated"
+    return True, ""
+
+
 def _detect_platform(base):
     """PS3 saves are folders; Xbox 360 saves are STFS files."""
     if os.path.isdir(base):
@@ -311,41 +362,14 @@ def run(year, base_dir, out_dir=None, log=print, rename=True, realignment=False,
                 p["_stats_raw"] = {}
 
         # Filter graduated/inactive
+        in_progress = _season_in_progress(cand, season)
         filtered = []
         for p in cand:
-            cls = (p["_class"] or "").upper()
-            is_fr = cls.startswith("FR") or (p["experience"] or 0) == 0
-            is_underclass = cls.startswith("SO") or cls.startswith("JR") or cls.startswith("FR")
-            is_sr_grad = cls.startswith("SR") or cls.startswith("GR") or "5" in cls or "6" in cls
-            st = p.get("_stats_raw") or {}
-            seasons = sorted([s for s in st.keys() if s.isdigit()], key=lambda x: int(x), reverse=True)
-            has_current = str(season) in st
-            has_prior = str(prior) in st
-            has_recent = any(int(s) >= season - 2 for s in seasons if s.isdigit())
-            espn_status = (p.get("_status") or "active").lower()
-            is_inactive = espn_status in ("inactive", "out", "suspended")
-            if is_inactive:
-                keep = False
-            elif is_fr:
-                keep = True
-            elif has_current:
-                keep = True
-            elif is_underclass:
-                keep = True
-            elif is_sr_grad and has_prior:
-                keep = True
-            elif is_sr_grad and has_recent:
-                keep = True
-            elif is_sr_grad and len(seasons) == 0:
-                keep = True
-            elif is_sr_grad and not has_recent:
-                keep = False
-            else:
-                keep = True
+            keep, reason = _keep_player(p, season, in_progress)
             if keep:
                 filtered.append(p)
             else:
-                log(f"        filtered out (graduated/inactive): {p['first']} {p['last']} ({p['_class']})")
+                log(f"        filtered out ({reason}): {p['first']} {p['last']} ({p['_class']})")
         cand = filtered
 
         def _depth_key(p):

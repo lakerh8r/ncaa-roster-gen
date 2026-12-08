@@ -355,7 +355,9 @@ directory and ensure the profile XUID matches Xenia's user profile.
    (`CON`) container and slices out the EA database on Xbox 360.
 2. Matches every FBS team to ESPN and downloads rosters.
 3. Downloads per-player season stats (current season + prior season).
-4. Filters out graduated/inactive players and maps everyone to NCAA 14
+4. Filters out graduated/inactive players (and, once a team's season is
+   under way, juniors and seniors with past stats but none this season, since
+   ESPN often keeps departed players listed) and maps everyone to NCAA 14
    positions (QB, HB, FB, WR, TE, LT, LG, C, RG, RT, LE, RE, DT, LOLB, MLB,
    ROLB, CB, FS, SS, K, P).
 5. Recalculates ratings (60% current season / 40% prior; 100% prior when no
