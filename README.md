@@ -362,12 +362,20 @@ directory and ensure the profile XUID matches Xenia's user profile.
    ROLB, CB, FS, SS, K, P).
 5. Recalculates ratings (60% current season / 40% prior; 100% prior when no
    current stats exist), assigns jersey numbers, and copies body/face models
-   from the closest base player so models are not distorted.
+   from the closest base player so models are not distorted. Each player's
+   face is then matched to the skin tone measured in his ESPN headshot
+   (players without a photo keep the copied face).
 6. Writes players, depth charts, team ratings, and the AP + Coaches Top 25.
 7. Re-encrypts the PS3 save (or repacks and rehashes the Xbox 360 save) and
    writes `report.txt` + `roster.csv` next to it.
 
 `report.txt` is a timestamped run log with per-step timings.
+
+Headshot photos are measured in memory and never saved; only one skin-tone
+number per player is kept, in a single `tones.json` (about 0.4 MB) that each
+run rewrites with just that season's players. ESPN cache files unused for 30
+days are deleted at the start of each run, so the cache (`NCAA_CACHE_DIR`)
+doesn't grow from year to year.
 
 ## Command line
 
@@ -395,6 +403,7 @@ Useful flags for `run`:
 | `--keep-name` | Keep the base save's folder name (recommended for PS3; ignored on 360) |
 | `--workers N` | Parallel downloads (default 10) |
 | `--skip-stats` | Skip ESPN stats; rate from prior season only (instant) |
+| `--no-faces` | Keep base-save faces instead of matching ESPN headshot skin tone |
 | `--no-rankings` | Do not touch the Top 25 |
 | `--realignment` | Apply the 2026 conference alignment (**experimental**; may freeze schedule generation) |
 

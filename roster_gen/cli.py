@@ -88,7 +88,7 @@ def cmd_run(args):
     try:
         out_dir = run(args.year, base, out, rename=not args.keep_name, realignment=args.realignment,
                       rankings=not args.no_rankings, workers=args.workers, skip_stats=args.skip_stats,
-                      platform=args.platform, resign=resign)
+                      platform=args.platform, resign=resign, faces=not args.no_faces)
         print(f"Output: {out_dir}")
         return 0
     except Exception as e:
@@ -149,6 +149,8 @@ def main(argv=None):
     sp.add_argument("--no-rankings", action="store_true", help="skip Top 25 ranking updates")
     sp.add_argument("--workers", type=int, default=10, help="number of parallel downloads (default 10)")
     sp.add_argument("--skip-stats", action="store_true", help="skip stats fetching (instant, uses priors only)")
+    sp.add_argument("--no-faces", action="store_true",
+                    help="don't match faces to ESPN headshot skin tone (keep base-save faces)")
     sp.set_defaults(func=cmd_run)
     sp = sub.add_parser("resign", help="re-sign an already generated Xbox 360 roster with Horizon")
     sp.add_argument("file", help="path to a ROSTER-* file")

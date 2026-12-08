@@ -141,6 +141,40 @@ def _cached(key, fetcher, ttl=STATS_TTL, missing_ttl=MISSING_TTL):
     return data
 
 
+# No cached entry is used after 30 days (the longest TTL above, espn_teams),
+# so older files are dead weight: players who left, past seasons' rosters.
+PRUNE_AGE = 86400 * 30
+
+
+def prune_cache(max_age=PRUNE_AGE, cache_dir=None, now=None):
+    """Delete expired cache files so the cache doesn't grow year over year.
+
+    Also removes per-player tone files from earlier versions (tone_v1_*.json),
+    which tones.json replaced. tones.json itself is kept: it holds only the
+    last run's players, so it can't grow. Returns (files, bytes) removed.
+    """
+    cache_dir = cache_dir or CACHE_DIR
+    now = time.time() if now is None else now
+    removed = freed = 0
+    try:
+        entries = list(os.scandir(cache_dir))
+    except OSError:
+        return 0, 0
+    for e in entries:
+        if e.name == "tones.json" or not e.is_file() or not (
+                e.name.endswith(".json") or e.name.endswith(".tmp")):
+            continue
+        try:
+            st = e.stat()
+            if e.name.startswith("tone_v1_") or now - st.st_mtime > max_age:
+                os.unlink(e.path)
+                removed += 1
+                freed += st.st_size
+        except OSError:
+            pass
+    return removed, freed
+
+
 def espn_teams():
     """Return list of {id, name, abbreviation, location} for all CFB teams."""
     def fetch():

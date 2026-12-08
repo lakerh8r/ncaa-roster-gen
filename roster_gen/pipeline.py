@@ -11,6 +11,8 @@ from roster_gen.db.writer import write_roster
 from roster_gen.sources.espn import espn_team_roster, espn_player_stats, map_position
 from roster_gen.sources.team_map import build_team_map
 from roster_gen.sources.hometowns import resolve_hometown, state_fallbacks
+from roster_gen.sources.headshots import face_for_tone, headshot_tone, load_tones, save_tones
+from roster_gen.sources.espn import prune_cache
 from collections import Counter
 from roster_gen.ratings.engine import rate_players
 from roster_gen import paths
@@ -109,6 +111,27 @@ def _keep_player(p, season, in_progress=False):
     return True, ""
 
 
+def _assign_faces(players, workers, log):
+    """Give each player a face matching the skin tone of his ESPN headshot.
+
+    Players without a usable photo (and walk-ons) keep the face copied from
+    the closest base player by position and weight.
+    """
+    targets = [p for p in players if p.get("espn_id")]
+    cache = load_tones()
+    with ThreadPoolExecutor(max_workers=max(workers, 8)) as ex:
+        tones = list(ex.map(lambda p: headshot_tone(p["espn_id"], cache), targets))
+    save_tones(cache, {p["espn_id"] for p in targets})
+    matched = 0
+    for p, ita in zip(targets, tones):
+        if ita is None:
+            continue
+        p["face"] = face_for_tone(ita, p["espn_id"])
+        matched += 1
+    log(f"  Faces: {matched} matched to headshot skin tone, "
+        f"{len(players) - matched} kept from base (no usable photo)")
+
+
 def _detect_platform(base):
     """PS3 saves are folders; Xbox 360 saves are STFS files."""
     if os.path.isdir(base):
@@ -125,7 +148,8 @@ def _detect_platform(base):
 
 
 def run(year, base_dir, out_dir=None, log=print, rename=True, realignment=False,
-        rankings=True, workers=10, skip_stats=False, platform="auto", resign=True):
+        rankings=True, workers=10, skip_stats=False, platform="auto", resign=True,
+        faces=True):
     season = year
     prior = year - 1
 
@@ -173,6 +197,10 @@ def run(year, base_dir, out_dir=None, log=print, rename=True, realignment=False,
         step_times.append((label, seconds))
         log(f"  --> {label} completed in {_dur(seconds)}")
         _step_t["last"] = now
+
+    removed, freed = prune_cache()
+    if removed:
+        log(f"Cache: removed {removed} old files ({freed / 1e6:.1f} MB of data)")
 
     log("[1/6] Reading base save..." if kind == "xbox360" else "[1/6] Decrypting base save...")
     work = os.path.join(str(paths.WORK_DIR), f"run_{season}")
@@ -461,6 +489,9 @@ def run(year, base_dir, out_dir=None, log=print, rename=True, realignment=False,
 
     log(f"  Hometowns: {home_counts['exact']} exact, {home_counts['close']} close match, "
         f"{home_counts['state']} state only, {home_counts['kept']} kept from base")
+
+    if faces:
+        _assign_faces(all_players, workers, log)
 
     _mark("Step 3: scrape rosters")
 

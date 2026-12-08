@@ -116,6 +116,10 @@ def _set_player_row(t, rec, p, attrs, base_db=None):
     t.set_int(rec, "PJEN", p.get("jersey", 0) or 0)
     if p.get("hometown_code") is not None:
         t.set_int(rec, "RCHD", p["hometown_code"])
+    # Face matched to the player's headshot skin tone (sources/headshots.py);
+    # without one he keeps the face copied with the body above.
+    if p.get("face") is not None:
+        t.set_int(rec, "PGHE", p["face"])
     for k, v in (attrs or {}).items():
         try:
             t.set_int(rec, k, int(v))
